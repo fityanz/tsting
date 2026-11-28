@@ -2162,6 +2162,11 @@ body {
 }
 
 @media (max-width: 640px) {
+  .section-featured .section-header-row {
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+
   .hero-section {
     height: calc(100svh - 34px);
     min-height: 680px;
@@ -2406,6 +2411,30 @@ body {
   width: clamp(180px, 22vw, 340px);
 }
 
+/* Compensate for transparent canvas so the visible resin stays near the blue reference size. */
+.resin-scroll-art[data-variant="6"] .resin-scroll-art__shape {
+  width: clamp(320px, 36vw, 520px);
+}
+
+.resin-scroll-art[data-variant="7"] .resin-scroll-art__shape {
+  width: clamp(360px, 42vw, 600px);
+}
+
+.resin-scroll-art[data-variant="7"] .resin-scroll-art__shape--top-right {
+  width: clamp(320px, 35vw, 500px);
+}
+
+.resin-scroll-art[data-variant="3"] .resin-scroll-art__shape,
+.resin-scroll-art[data-variant="4"] .resin-scroll-art__shape,
+.resin-scroll-art[data-variant="5"] .resin-scroll-art__shape {
+  aspect-ratio: 1 / 1;
+}
+
+.resin-scroll-art[data-variant="6"] .resin-scroll-art__shape,
+.resin-scroll-art[data-variant="7"] .resin-scroll-art__shape {
+  aspect-ratio: 10 / 9;
+}
+
 .resin-scroll-art[data-variant="3"] .resin-scroll-art__shape--top-right,
 .resin-scroll-art[data-variant="4"] .resin-scroll-art__shape--top-right,
 .resin-scroll-art[data-variant="5"] .resin-scroll-art__shape--top-right,
@@ -2526,6 +2555,7 @@ body {
 @media (max-width: 640px) {
   .resin-scroll-art__shape {
     width: clamp(160px, 52vw, 220px);
+    transition: opacity 140ms linear, transform 160ms linear;
   }
 
   .resin-scroll-art[data-variant="3"] .resin-scroll-art__shape {
@@ -2540,9 +2570,12 @@ body {
     width: clamp(160px, 46vw, 210px);
   }
 
-  .resin-scroll-art[data-variant="6"] .resin-scroll-art__shape,
-  .resin-scroll-art[data-variant="7"] .resin-scroll-art__shape {
-    width: clamp(180px, 58vw, 250px);
+  .resin-scroll-art[data-variant="6"] .resin-scroll-art__shape--top-right {
+    width: clamp(210px, 72vw, 300px);
+  }
+
+  .resin-scroll-art[data-variant="7"] .resin-scroll-art__shape--top-right {
+    width: clamp(240px, 80vw, 330px);
   }
 
   .resin-scroll-art__shape--bottom-left {
@@ -2561,9 +2594,12 @@ body {
     width: clamp(190px, 56vw, 250px);
   }
 
-  .resin-scroll-art[data-variant="6"] .resin-scroll-art__shape--bottom-left,
+  .resin-scroll-art[data-variant="6"] .resin-scroll-art__shape--bottom-left {
+    width: clamp(270px, 88vw, 360px);
+  }
+
   .resin-scroll-art[data-variant="7"] .resin-scroll-art__shape--bottom-left {
-    width: clamp(210px, 70vw, 290px);
+    width: clamp(300px, 99vw, 410px);
   }
 
   .resin-scroll-art[data-variant="3"] .resin-scroll-art__shape--top-right,
@@ -2595,6 +2631,11 @@ body {
   .resin-scroll-art.is-ready.is-scroll-up[data-variant="6"] .resin-scroll-art__shape--bottom-left,
   .resin-scroll-art.is-ready.is-scroll-up[data-variant="7"] .resin-scroll-art__shape--bottom-left {
     opacity: 0.46;
+  }
+
+  .resin-scroll-art.is-ready.is-glow-top .resin-scroll-art__shape--top-right::after,
+  .resin-scroll-art.is-ready.is-glow-bottom .resin-scroll-art__shape--bottom-left::after {
+    animation-duration: 650ms;
   }
 
   .resin-scroll-art__shape--top-right {
