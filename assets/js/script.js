@@ -502,10 +502,67 @@
     orderedProducts.forEach((product) => {
       track.appendChild(createProductCardElement(product));
     });
+    track.querySelectorAll("img").forEach((image) => {
+      image.draggable = false;
+    });
 
     let snapRestoreTimer = null;
     let isProgrammaticScroll = false;
     let programmaticTimer = null;
+    let activePointerId = null;
+    let gestureStartX = 0;
+    let gestureStartY = 0;
+    let gestureStartScrollLeft = 0;
+    let gestureAxis = null;
+    let suppressCardClickUntil = 0;
+
+    function resetFeaturedPointer() {
+      activePointerId = null;
+      gestureAxis = null;
+      track.classList.remove("is-dragging");
+    }
+
+    track.addEventListener("pointerdown", (event) => {
+      if (activePointerId !== null || (event.pointerType === "mouse" && event.button !== 0)) return;
+      activePointerId = event.pointerId;
+      gestureStartX = event.clientX;
+      gestureStartY = event.clientY;
+      gestureStartScrollLeft = track.scrollLeft;
+      gestureAxis = null;
+    });
+
+    window.addEventListener("pointermove", (event) => {
+      if (event.pointerId !== activePointerId) return;
+      const deltaX = event.clientX - gestureStartX;
+      const deltaY = event.clientY - gestureStartY;
+
+      if (!gestureAxis && Math.max(Math.abs(deltaX), Math.abs(deltaY)) > 8) {
+        gestureAxis = Math.abs(deltaX) > Math.abs(deltaY) ? "horizontal" : "vertical";
+        if (gestureAxis === "horizontal") track.classList.add("is-dragging");
+        else resetFeaturedPointer();
+      }
+
+      if (gestureAxis === "horizontal") {
+        track.scrollLeft = gestureStartScrollLeft - deltaX;
+      }
+    }, { passive: true });
+
+    window.addEventListener("pointerup", (event) => {
+      if (event.pointerId !== activePointerId) return;
+      if (gestureAxis === "horizontal") suppressCardClickUntil = Date.now() + 120;
+      resetFeaturedPointer();
+    });
+
+    window.addEventListener("pointercancel", resetFeaturedPointer);
+
+    track.addEventListener("click", (event) => {
+      if (Date.now() < suppressCardClickUntil) {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+    }, true);
+
+    track.addEventListener("dragstart", (event) => event.preventDefault());
 
     function setActiveTabUI(mode) {
       tabs.forEach((tab) => {

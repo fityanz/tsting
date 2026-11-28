@@ -708,10 +708,19 @@ select {
   display: flex;
   gap: var(--gutter);
   overflow-x: auto;
-  scroll-snap-type: x mandatory;
+  overflow-y: hidden;
+  scroll-snap-type: none;
   scrollbar-width: none;
   padding-right: 14vw;
   padding-bottom: 8px;
+  touch-action: pan-y pinch-zoom;
+  cursor: grab;
+}
+
+.featured-track.is-dragging {
+  scroll-snap-type: none;
+  user-select: none;
+  cursor: grabbing;
 }
 
 .featured-track::-webkit-scrollbar {
@@ -720,7 +729,12 @@ select {
 
 .featured-track .product-card {
   flex: 0 0 clamp(270px, 24vw, 330px);
-  scroll-snap-align: start;
+  scroll-snap-align: none;
+}
+
+.featured-track img {
+  -webkit-user-drag: none;
+  user-select: none;
 }
 
 .featured-footer-action {
