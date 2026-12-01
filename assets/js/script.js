@@ -523,6 +523,9 @@
     }
 
     track.addEventListener("pointerdown", (event) => {
+      const useNativeTabletScroll = event.pointerType !== "mouse"
+        && window.matchMedia("(min-width: 641px) and (pointer: coarse)").matches;
+      if (useNativeTabletScroll) return;
       if (activePointerId !== null || (event.pointerType === "mouse" && event.button !== 0)) return;
       activePointerId = event.pointerId;
       gestureStartX = event.clientX;
