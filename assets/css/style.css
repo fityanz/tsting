@@ -182,7 +182,8 @@ select {
 }
 
 .btn:active {
-  transform: scale(0.98);
+  transform: scale(0.96);
+  transition-duration: 100ms;
 }
 
 .btn-primary {
@@ -421,6 +422,12 @@ select {
   color: inherit;
   flex-direction: column;
   gap: 5px;
+  transition: transform var(--dur-fast) var(--ease-luxury);
+}
+
+.nav-toggle:active {
+  transform: scale(0.94);
+  transition-duration: 100ms;
 }
 
 .hamburger-line {
@@ -480,6 +487,12 @@ select {
   color: var(--text-primary);
   cursor: pointer;
   padding: 4px 8px;
+  transition: transform var(--dur-fast) var(--ease-luxury);
+}
+
+.drawer-close:active {
+  transform: scale(0.94);
+  transition-duration: 100ms;
 }
 
 .mobile-nav-list {
@@ -587,7 +600,12 @@ select {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  transition: background-color var(--dur-fast) var(--ease-luxury), border-color var(--dur-fast) var(--ease-luxury);
+  transition: background-color var(--dur-fast) var(--ease-luxury), border-color var(--dur-fast) var(--ease-luxury), transform var(--dur-fast) var(--ease-luxury);
+}
+
+.hero-arrow:active {
+  transform: scale(0.96);
+  transition-duration: 100ms;
 }
 
 .hero-arrow:hover {
@@ -615,6 +633,11 @@ select {
 .hero-dot.is-active {
   background-color: var(--text-light);
   transform: scale(1.2);
+}
+
+.hero-dot:active {
+  transform: scale(1.35);
+  transition-duration: 100ms;
 }
 
 /* Sections Spacing */
@@ -666,7 +689,12 @@ select {
   color: var(--text-muted);
   cursor: pointer;
   margin-bottom: -1px;
-  transition: color var(--dur-fast) var(--ease-luxury), border-color var(--dur-fast) var(--ease-luxury);
+  transition: color var(--dur-fast) var(--ease-luxury), border-color var(--dur-fast) var(--ease-luxury), transform var(--dur-fast) var(--ease-luxury);
+}
+
+.tab-btn:active {
+  transform: scale(0.96);
+  transition-duration: 100ms;
 }
 
 .tab-btn.is-active {
@@ -690,7 +718,12 @@ select {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  transition: border-color var(--dur-fast) var(--ease-luxury), background-color var(--dur-fast) var(--ease-luxury);
+  transition: border-color var(--dur-fast) var(--ease-luxury), background-color var(--dur-fast) var(--ease-luxury), color var(--dur-fast) var(--ease-luxury), transform var(--dur-fast) var(--ease-luxury);
+}
+
+.circle-arrow-btn:active {
+  transform: scale(0.96);
+  transition-duration: 100ms;
 }
 
 .circle-arrow-btn:hover {
@@ -766,6 +799,11 @@ select {
   font: inherit;
   text-align: left;
   cursor: pointer;
+  transition: transform 100ms var(--ease-luxury);
+}
+
+.product-card-trigger:active {
+  transform: scale(0.98);
 }
 
 .product-card-trigger:focus-visible {
@@ -1131,7 +1169,13 @@ select {
   transition:
     background-color var(--dur-fast) var(--ease-luxury),
     color var(--dur-fast) var(--ease-luxury),
-    border-color var(--dur-fast) var(--ease-luxury);
+    border-color var(--dur-fast) var(--ease-luxury),
+    transform var(--dur-fast) var(--ease-luxury);
+}
+
+.filter-btn:active {
+  transform: scale(0.96);
+  transition-duration: 100ms;
 }
 
 .filter-btn:hover {
@@ -1412,6 +1456,11 @@ select {
   border-radius: 6px;
   overflow: hidden;
   cursor: zoom-in;
+  transition: transform 100ms var(--ease-luxury);
+}
+
+.gallery-trigger:active {
+  transform: scale(0.98);
 }
 
 .gallery-trigger img {
@@ -1492,6 +1541,12 @@ select {
   border-radius: 50%;
   font-size: 24px;
   cursor: pointer;
+  transition: transform var(--dur-fast) var(--ease-luxury);
+}
+
+.lightbox-close:active {
+  transform: scale(0.94);
+  transition-duration: 100ms;
 }
 
 .lightbox-nav {
@@ -1505,6 +1560,12 @@ select {
   height: 44px;
   border-radius: 50%;
   cursor: pointer;
+  transition: background-color var(--dur-fast) var(--ease-luxury), transform var(--dur-fast) var(--ease-luxury);
+}
+
+.lightbox-nav:active {
+  transform: translateY(-50%) scale(0.94);
+  transition-duration: 100ms;
 }
 
 .lightbox-prev {
@@ -1693,7 +1754,7 @@ select {
   opacity: 0;
   transform: translateY(12px);
   pointer-events: none;
-  transition: opacity var(--dur-fast) var(--ease-luxury), transform var(--dur-fast) var(--ease-luxury);
+  transition: opacity var(--dur-fast) var(--ease-luxury), transform var(--dur-fast) var(--ease-luxury), color var(--dur-fast) var(--ease-luxury);
 }
 
 .back-to-top.is-visible {
@@ -1702,8 +1763,19 @@ select {
   pointer-events: auto;
 }
 
+.back-to-top.is-visible:active {
+  transform: translateY(0) scale(0.94);
+  transition-duration: 100ms;
+}
+
 .mobile-sticky-wa {
   display: none;
+  transition: opacity var(--dur-fast) var(--ease-luxury);
+}
+
+.mobile-sticky-wa:active {
+  opacity: 0.85;
+  transition-duration: 100ms;
 }
 
 /* Shared scroll reveal animation. Gallery items override this locally. */
@@ -2338,7 +2410,7 @@ body {
 }
 
 .lightbox-nav:hover {
-  background: rgba(255, 255, 255, 0.12);
+  background-color: rgba(255, 255, 255, 0.12);
 }
 
 :focus-visible {
@@ -2779,6 +2851,12 @@ body {
   color: var(--text-primary);
   font: 300 30px/1 var(--font-sans);
   cursor: pointer;
+  transition: transform var(--dur-fast) var(--ease-luxury);
+}
+
+.product-detail-close:active {
+  transform: scale(0.94);
+  transition-duration: 100ms;
 }
 
 .product-detail-gallery {
@@ -2822,6 +2900,12 @@ body {
   color: #fff;
   font: 300 27px/1 var(--font-sans);
   cursor: pointer;
+  transition: transform var(--dur-fast) var(--ease-luxury);
+}
+
+.product-detail-arrow:active {
+  transform: translateY(-50%) scale(0.94);
+  transition-duration: 100ms;
 }
 
 .product-detail-prev {
@@ -2860,10 +2944,21 @@ body {
   border: 1px solid transparent;
   background: #181614;
   cursor: pointer;
+  transition: transform var(--dur-fast) var(--ease-luxury);
+}
+
+.product-detail-thumb:active {
+  transform: scale(0.96);
+  transition-duration: 100ms;
 }
 
 .product-detail-thumb.is-active {
   border-color: var(--accent-brass);
+}
+
+.hero-dot.is-active:active {
+  transform: scale(1.35);
+  transition-duration: 100ms;
 }
 
 .product-detail-thumb img {
