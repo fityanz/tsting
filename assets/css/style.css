@@ -1385,6 +1385,19 @@ select {
   margin: 0;
 }
 
+.gallery-item.reveal {
+  filter: none;
+  transform: translateY(12px);
+  transition: opacity 280ms var(--ease-luxury), transform 280ms var(--ease-luxury);
+  transition-delay: 0ms;
+}
+
+.gallery-item.reveal.is-revealed {
+  filter: none;
+  opacity: 1;
+  transform: translateY(0);
+}
+
 .gallery-item.is-hidden {
   display: none;
 }
@@ -1693,15 +1706,21 @@ select {
   display: none;
 }
 
-/* Scroll Reveal Animation (Transform + Opacity only) */
+/* Shared scroll reveal animation. Gallery items override this locally. */
 .reveal {
   opacity: 0;
-  transform: translateY(12px);
-  transition: opacity 420ms var(--ease-luxury), transform 420ms var(--ease-luxury);
+  filter: blur(4px);
+  transform: translateY(22px);
+  transition:
+    opacity 700ms var(--ease-luxury),
+    transform 700ms var(--ease-luxury),
+    filter 700ms var(--ease-luxury);
+  transition-delay: var(--reveal-delay, 0ms);
 }
 
 .reveal.is-revealed {
   opacity: 1;
+  filter: blur(0);
   transform: translateY(0);
 }
 
@@ -1851,20 +1870,6 @@ select {
     opacity: 1;
     transform: translateY(0);
   }
-}
-
-.reveal {
-  filter: blur(4px);
-  transform: translateY(22px);
-  transition:
-    opacity 700ms var(--ease-luxury),
-    transform 700ms var(--ease-luxury),
-    filter 700ms var(--ease-luxury);
-  transition-delay: var(--reveal-delay, 0ms);
-}
-
-.reveal.is-revealed {
-  filter: blur(0);
 }
 
 .product-img {
@@ -2608,9 +2613,13 @@ body {
 }
 
 @media (max-width: 640px) {
+  .gallery-item.reveal {
+    transition-delay: 0ms !important;
+  }
+
   .resin-scroll-art__shape {
     width: clamp(160px, 52vw, 220px);
-    transition: opacity 140ms linear, transform 160ms linear;
+    transition: none !important;
   }
 
   .resin-scroll-art[data-variant="3"] .resin-scroll-art__shape {
@@ -2690,7 +2699,15 @@ body {
 
   .resin-scroll-art.is-ready.is-glow-top .resin-scroll-art__shape--top-right::after,
   .resin-scroll-art.is-ready.is-glow-bottom .resin-scroll-art__shape--bottom-left::after {
-    animation-duration: 650ms;
+    animation: none !important;
+    filter: none !important;
+    opacity: 0 !important;
+  }
+
+  .resin-scroll-art__shape::after {
+    animation: none !important;
+    filter: none !important;
+    opacity: 0 !important;
   }
 
   .resin-scroll-art__shape--top-right {

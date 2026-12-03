@@ -889,6 +889,7 @@
 
     let activeIndex = 0;
     let lastFocusedTrigger = null;
+    const preloadedLightboxImages = new Map();
 
     function getVisibleTriggers() {
       return triggers.filter((btn) => !btn.closest(".gallery-item").classList.contains("is-hidden"));
@@ -906,6 +907,22 @@
       activeIndex = index;
     }
 
+    function preloadLightboxNeighbors(visibleList, index) {
+      if (visibleList.length < 2) return;
+
+      [-1, 1].forEach((offset) => {
+        const neighborIndex = (index + offset + visibleList.length) % visibleList.length;
+        const neighborImage = visibleList[neighborIndex].querySelector("img");
+        const source = neighborImage?.currentSrc || neighborImage?.src;
+        if (!source || preloadedLightboxImages.has(source)) return;
+
+        const preload = new Image();
+        preload.decoding = "async";
+        preload.src = source;
+        preloadedLightboxImages.set(source, preload);
+      });
+    }
+
     function openLightbox(triggerBtn) {
       const visibleList = getVisibleTriggers();
       const idx = visibleList.indexOf(triggerBtn);
@@ -913,6 +930,7 @@
 
       lastFocusedTrigger = triggerBtn;
       updateLightbox(visibleList, idx);
+      preloadLightboxNeighbors(visibleList, idx);
       lightbox.hidden = false;
       document.body.style.overflow = "hidden";
       lbClose.focus();
@@ -931,6 +949,7 @@
       if (visibleList.length === 0) return;
       const nextIdx = (activeIndex + delta + visibleList.length) % visibleList.length;
       updateLightbox(visibleList, nextIdx);
+      preloadLightboxNeighbors(visibleList, nextIdx);
     }
 
     triggers.forEach((btn) => {
