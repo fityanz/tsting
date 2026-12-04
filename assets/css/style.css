@@ -1,7 +1,7 @@
 /* ==========================================================================
    BJO FURFACE — Quiet Luxury Editorial Stylesheet
    Palette: #FFFFFF, #F9F3EC, #26221C, #E5E5E5, #9A7B2D (sparingly), #241A12
-   Typography: Cormorant Garamond (Headings) & Jost (Body/UI)
+   Typography: Fraunces (Headings) & Inter (Body/UI)
    ========================================================================== */
 
 :root {
@@ -15,8 +15,8 @@
   --border-color: #E5E5E5;
   --accent-brass: #9A7B2D;
 
-  --font-serif: 'Cormorant Garamond', Georgia, serif;
-  --font-sans: 'Jost', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'Fraunces', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
 
   --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
   --dur-fast: 280ms;
@@ -45,6 +45,7 @@ body {
   background-color: var(--bg-primary);
   color: var(--text-primary);
   font-family: var(--font-sans);
+  font-optical-sizing: auto;
   font-weight: 400;
   font-size: 15.5px;
   line-height: 1.65;
