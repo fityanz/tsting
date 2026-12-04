@@ -386,6 +386,32 @@ select {
   gap: 12px;
 }
 
+.language-switch {
+  padding: 7px 9px;
+  border: 0;
+  border-bottom: 1px solid currentColor;
+  background: transparent;
+  color: inherit;
+  font: 500 12px/1 var(--font-sans);
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  transition: opacity var(--dur-fast) var(--ease-luxury);
+}
+
+.language-switch:hover {
+  opacity: 0.68;
+}
+
+.language-switch:active {
+  transform: scale(0.96);
+  transition-duration: 100ms;
+}
+
+.language-switch-drawer {
+  align-self: flex-start;
+  margin-top: 16px;
+}
+
 .btn-header-cta {
   padding: 9px 20px;
   font-size: 13px;
