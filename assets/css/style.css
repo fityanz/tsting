@@ -2690,51 +2690,51 @@ body {
   }
 
   .resin-scroll-art__shape {
-    width: clamp(160px, 52vw, 220px);
+    width: clamp(120px, 39vw, 165px);
   }
 
   .resin-scroll-art[data-variant="3"] .resin-scroll-art__shape {
-    width: clamp(180px, 62vw, 270px);
+    width: clamp(135px, 47vw, 203px);
   }
 
   .resin-scroll-art[data-variant="4"] .resin-scroll-art__shape {
-    width: clamp(245px, 76vw, 320px);
+    width: clamp(184px, 57vw, 240px);
   }
 
   .resin-scroll-art[data-variant="5"] .resin-scroll-art__shape {
-    width: clamp(160px, 46vw, 210px);
+    width: clamp(120px, 35vw, 158px);
   }
 
   .resin-scroll-art[data-variant="6"] .resin-scroll-art__shape--top-right {
-    width: clamp(210px, 72vw, 300px);
+    width: clamp(158px, 54vw, 225px);
   }
 
   .resin-scroll-art[data-variant="7"] .resin-scroll-art__shape--top-right {
-    width: clamp(240px, 80vw, 330px);
+    width: clamp(180px, 60vw, 248px);
   }
 
   .resin-scroll-art__shape--bottom-left {
-    width: clamp(190px, 64vw, 270px);
+    width: clamp(143px, 48vw, 203px);
   }
 
   .resin-scroll-art[data-variant="3"] .resin-scroll-art__shape--bottom-left {
-    width: clamp(210px, 70vw, 310px);
+    width: clamp(158px, 53vw, 233px);
   }
 
   .resin-scroll-art[data-variant="4"] .resin-scroll-art__shape--bottom-left {
-    width: clamp(270px, 84vw, 350px);
+    width: clamp(203px, 63vw, 263px);
   }
 
   .resin-scroll-art[data-variant="5"] .resin-scroll-art__shape--bottom-left {
-    width: clamp(190px, 56vw, 250px);
+    width: clamp(143px, 42vw, 188px);
   }
 
   .resin-scroll-art[data-variant="6"] .resin-scroll-art__shape--bottom-left {
-    width: clamp(270px, 88vw, 360px);
+    width: clamp(203px, 66vw, 270px);
   }
 
   .resin-scroll-art[data-variant="7"] .resin-scroll-art__shape--bottom-left {
-    width: clamp(300px, 99vw, 410px);
+    width: clamp(225px, 74vw, 308px);
   }
 
   .resin-scroll-art[data-variant="3"] .resin-scroll-art__shape--top-right,
