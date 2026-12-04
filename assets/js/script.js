@@ -28,7 +28,7 @@
         { src: "assets/img/pemba-abstrack-4.jpeg", alt: "Tampak bagian dalam dan label tas Pemba Abstrack" },
         { src: "assets/img/pemba-abstrack-5.jpeg", alt: "Detail pengunci dan pegangan tas Pemba Abstrack" }
       ],
-      description: "Tas kayu yang merayakan keunikan, ketidaksempurnaan yang harmonis, dan kebebasan berekspresi melalui perpaduan kayu jati dan resin. Bahan bakunya limbah kayu jati dari kawasan Alas Roban, terutama limbah akar, yang dipadukan dengan resin; karena setiap potongan kayu membawa guratan dan lekuk alami yang berbeda, tidak ada dua produk yang sama persis, sesuai tagline One Product For One Person.",
+      description: "Tas kayu yang merayakan keunikan, ketidaksempurnaan yang harmonis, dan kebebasan berekspresi melalui perpaduan kayu jati dan resin. Bahan bakunya limbah kayu jati dari kawasan Alas Roban, terutama limbah akar, yang dipadukan dengan resin; guratan alaminya berbeda di setiap potongan, jadi tidak ada dua produk yang sama persis.",
       material: "Limbah kayu jati Alas Roban dan resin",
       dimensions: "20 × 10",
       featured: true,
@@ -52,7 +52,7 @@
         { src: "assets/img/lucia-island-new-natural-4.jpeg", alt: "Tas Lucia Island dengan rantai metal tampak utuh" },
         { src: "assets/img/lucia-island-new-natural-5.jpeg", alt: "Tampak samping tas Lucia Island dan label Bjo Furface" }
       ],
-      description: "Tas kayu yang memadukan keindahan sederhana dengan keunikan serat alami dan resin. Setiap susunan material membentuk karakter yang berbeda. Bahan bakunya limbah kayu jati dari kawasan Alas Roban, terutama limbah akar, yang dipadukan dengan resin; karena setiap potongan kayu membawa guratan dan lekuk alami yang berbeda, tidak ada dua produk yang sama persis, sesuai tagline One Product For One Person.",
+      description: "Tas kayu yang memadukan keindahan sederhana dengan keunikan serat alami dan resin. Setiap susunan material membentuk karakter yang berbeda. Bahan bakunya limbah kayu jati dari kawasan Alas Roban, terutama limbah akar, yang dipadukan dengan resin; guratan alaminya berbeda di setiap potongan, jadi tidak ada dua produk yang sama persis.",
       material: "Limbah kayu jati Alas Roban dan resin",
       dimensions: "20 × 10",
       featured: true,
@@ -75,7 +75,7 @@
         { src: "assets/img/telenan-island-3.jpeg", alt: "Detail pegangan telenan Island" },
         { src: "assets/img/telenan-island-4.jpeg", alt: "Telenan Island tampak utuh dengan pola kayu dan resin" }
       ],
-      description: "Perpaduan fungsi dan seni dalam satu peralatan dapur. Garis resin dan serat kayu jati membentuk komposisi yang khas pada setiap karya. Bahan bakunya limbah kayu jati dari kawasan Alas Roban, terutama limbah akar, yang dipadukan dengan resin; karena setiap potongan kayu membawa guratan dan lekuk alami yang berbeda, tidak ada dua produk yang sama persis, sesuai tagline One Product For One Person.",
+      description: "Perpaduan fungsi dan seni dalam satu peralatan dapur. Garis resin dan serat kayu jati membentuk komposisi yang khas pada setiap karya. Bahan bakunya limbah kayu jati dari kawasan Alas Roban, terutama limbah akar, yang dipadukan dengan resin; guratan alaminya berbeda di setiap potongan, jadi tidak ada dua produk yang sama persis.",
       material: "Limbah kayu jati Alas Roban dan resin",
       dimensions: "30 × 19",
       featured: false,
@@ -99,7 +99,7 @@
         { src: "assets/img/penampan-island-4.jpg", alt: "Detail sisi dan konstruksi Penampan Island" },
         { src: "assets/img/penampan-island-5.jpg", alt: "Tampak sisi Penampan Island dengan detail resin" }
       ],
-      description: "Penampan saji yang memadukan fungsi dengan komposisi resin dan kayu jati. Tersedia dalam beberapa ukuran untuk kebutuhan penyajian yang berbeda. Bahan bakunya limbah kayu jati dari kawasan Alas Roban, terutama limbah akar, yang dipadukan dengan resin; karena setiap potongan kayu membawa guratan dan lekuk alami yang berbeda, tidak ada dua produk yang sama persis, sesuai tagline One Product For One Person.",
+      description: "Penampan saji yang memadukan fungsi dengan komposisi resin dan kayu jati. Tersedia dalam beberapa ukuran untuk kebutuhan penyajian yang berbeda. Bahan bakunya limbah kayu jati dari kawasan Alas Roban, terutama limbah akar, yang dipadukan dengan resin; guratan alaminya berbeda di setiap potongan, jadi tidak ada dua produk yang sama persis.",
       material: "Limbah kayu jati Alas Roban dan resin",
       dimensions: "S 32,5 x 20 x 5,5 cm / M 37 x 23 x 5,5 cm / L 48,5 x 26 x 5,5 cm",
       featured: false,
@@ -122,7 +122,7 @@
         { src: "assets/img/natural-island-wall-clock-3.jpeg", alt: "Detail jarum dan serat kayu pada jam dinding" },
         { src: "assets/img/natural-island-wall-clock-4.jpeg", alt: "Close-up perpaduan resin dan kayu pada dial jam" }
       ],
-      description: "Jam dinding fungsional dengan karakter kayu jati dan resin. Bentuk serat, warna resin, dan penanda waktu memberi tiap karya tampilan yang khas. Bahan bakunya limbah kayu jati dari kawasan Alas Roban, terutama limbah akar, yang dipadukan dengan resin; karena setiap potongan kayu membawa guratan dan lekuk alami yang berbeda, tidak ada dua produk yang sama persis, sesuai tagline One Product For One Person.",
+      description: "Jam dinding fungsional dengan karakter kayu jati dan resin. Bentuk serat, warna resin, dan penanda waktu memberi tiap karya tampilan yang khas. Bahan bakunya limbah kayu jati dari kawasan Alas Roban, terutama limbah akar, yang dipadukan dengan resin; guratan alaminya berbeda di setiap potongan, jadi tidak ada dua produk yang sama persis.",
       material: "Limbah kayu jati Alas Roban dan resin",
       dimensions: "30 × 30; pilihan diameter 20, 25, dan 30 cm",
       featured: false,
@@ -146,7 +146,7 @@
         { src: "assets/img/wooden-watch-gold-4.jpeg", alt: "Detail dial dan strap Wooden Watch Gold" },
         { src: "assets/img/wooden-watch-gold-5.jpeg", alt: "Detail kayu dan pengunci Wooden Watch Gold" }
       ],
-      description: "Jam tangan kayu yang membawa karakter serat alami ke dalam aksesori sehari-hari. Aksen warna gold melengkapi perpaduan kayu jati dan resin. Bahan bakunya limbah kayu jati dari kawasan Alas Roban, terutama limbah akar, yang dipadukan dengan resin; karena setiap potongan kayu membawa guratan dan lekuk alami yang berbeda, tidak ada dua produk yang sama persis, sesuai tagline One Product For One Person.",
+      description: "Jam tangan kayu yang membawa karakter serat alami ke dalam aksesori sehari-hari. Aksen warna gold melengkapi perpaduan kayu jati dan resin. Bahan bakunya limbah kayu jati dari kawasan Alas Roban, terutama limbah akar, yang dipadukan dengan resin; guratan alaminya berbeda di setiap potongan, jadi tidak ada dua produk yang sama persis.",
       material: "Limbah kayu jati Alas Roban dan resin",
       dimensions: "4,2 × 4,2",
       featured: false,
@@ -170,7 +170,7 @@
         { src: "assets/img/wooden-watch-silver-4.jpg", alt: "Detail strap kayu Wooden Watch Silver" },
         { src: "assets/img/wooden-watch-silver-5.jpg", alt: "Detail pengunci dan konstruksi Wooden Watch Silver" }
       ],
-      description: "Jam tangan kayu dengan resin dan aksen silver. Perpaduan bahan alami dan komponen metal menghadirkan aksesori fungsional dengan karakter khas. Bahan bakunya limbah kayu jati dari kawasan Alas Roban, terutama limbah akar, yang dipadukan dengan resin; karena setiap potongan kayu membawa guratan dan lekuk alami yang berbeda, tidak ada dua produk yang sama persis, sesuai tagline One Product For One Person.",
+      description: "Jam tangan kayu dengan resin dan aksen silver. Perpaduan bahan alami dan komponen metal menghadirkan aksesori fungsional dengan karakter khas. Bahan bakunya limbah kayu jati dari kawasan Alas Roban, terutama limbah akar, yang dipadukan dengan resin; guratan alaminya berbeda di setiap potongan, jadi tidak ada dua produk yang sama persis.",
       material: "Limbah kayu jati Alas Roban dan resin",
       dimensions: "4,2 × 4,2",
       featured: false,
