@@ -2385,14 +2385,14 @@ body {
   height: 8px;
   border-right: 1px solid currentColor;
   border-bottom: 1px solid currentColor;
-  transform: rotate(-45deg);
+  transform: translateX(-2px) rotate(-45deg);
   transition: transform 300ms var(--ease-luxury), color 300ms var(--ease-luxury);
 }
 
 #hero-prev::before,
 #featured-prev::before,
 .lightbox-prev::before {
-  transform: rotate(135deg);
+  transform: translateX(2px) rotate(135deg);
 }
 
 .back-to-top {
@@ -2403,7 +2403,7 @@ body {
 }
 
 .back-to-top::before {
-  transform: rotate(225deg);
+  transform: translateY(2px) rotate(225deg);
 }
 
 .back-to-top:hover,
@@ -2834,7 +2834,7 @@ body {
   border: 1px solid var(--border-color);
   background: var(--bg-primary);
   color: var(--text-primary);
-  font: 300 30px/1 var(--font-sans);
+  font-size: 0;
   cursor: pointer;
   transition: transform var(--dur-fast) var(--ease-luxury);
 }
@@ -2842,6 +2842,23 @@ body {
 .product-detail-close:active {
   transform: scale(0.94);
   transition-duration: 100ms;
+}
+
+.product-detail-close::before,
+.product-detail-close::after {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 1px;
+  background: currentColor;
+}
+
+.product-detail-close::before {
+  transform: rotate(45deg);
+}
+
+.product-detail-close::after {
+  transform: rotate(-45deg);
 }
 
 .product-detail-gallery {
@@ -2883,7 +2900,7 @@ body {
   border: 1px solid rgba(255, 255, 255, 0.48);
   background: rgba(20, 18, 16, 0.56);
   color: #fff;
-  font: 300 27px/1 var(--font-sans);
+  font-size: 0;
   cursor: pointer;
   transition: transform var(--dur-fast) var(--ease-luxury);
 }
@@ -2891,6 +2908,23 @@ body {
 .product-detail-arrow:active {
   transform: translateY(-50%) scale(0.94);
   transition-duration: 100ms;
+}
+
+.product-detail-arrow::before {
+  content: "";
+  display: block;
+  width: 8px;
+  height: 8px;
+  border-right: 1px solid currentColor;
+  border-bottom: 1px solid currentColor;
+}
+
+.product-detail-next::before {
+  transform: translateX(-2px) rotate(-45deg);
+}
+
+.product-detail-prev::before {
+  transform: translateX(2px) rotate(135deg);
 }
 
 .product-detail-prev {
