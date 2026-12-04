@@ -1133,7 +1133,7 @@ select {
 }
 
 .page-intro {
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: clamp(19px, 1.8vw, 22px);
   line-height: 1.5;
   color: var(--text-primary);
@@ -2260,7 +2260,7 @@ body {
 }
 
 .page-title {
-  font-size: clamp(44px, 6vw, 74px);
+  font-size: clamp(38px, 4.6vw, 60px);
   letter-spacing: -0.03em;
 }
 
