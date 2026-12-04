@@ -314,6 +314,8 @@
     })).then(() => resinArt.classList.add("is-ready"));
 
     let previousY = window.scrollY;
+    let activeResinDirection = 0;
+    let directionProgress = 0;
     let resinFramePending = false;
     let resinTopGlowPlayed = false;
     let resinBottomGlowPlayed = false;
@@ -322,6 +324,34 @@
       resinFramePending = false;
       const y = window.scrollY;
       const delta = y - previousY;
+      if (window.matchMedia("(max-width: 640px)").matches) {
+        previousY = y;
+        if (!delta) return;
+
+        const direction = Math.sign(delta);
+        if (direction === activeResinDirection) {
+          directionProgress = 0;
+          return;
+        }
+
+        directionProgress += delta;
+        if (Math.abs(directionProgress) < 24) return;
+
+        activeResinDirection = directionProgress > 0 ? 1 : -1;
+        directionProgress = 0;
+        resinArt.classList.toggle("is-scroll-down", activeResinDirection > 0);
+        resinArt.classList.toggle("is-scroll-up", activeResinDirection < 0);
+
+        if (activeResinDirection > 0 && !resinTopGlowPlayed) {
+          resinArt.classList.add("is-glow-top");
+          resinTopGlowPlayed = true;
+        } else if (activeResinDirection < 0 && !resinBottomGlowPlayed) {
+          resinArt.classList.add("is-glow-bottom");
+          resinBottomGlowPlayed = true;
+        }
+        return;
+      }
+
       if (Math.abs(delta) < 3) return;
       previousY = y;
 

@@ -2690,6 +2690,16 @@ body {
     transition-delay: 0ms !important;
   }
 
+  .resin-scroll-art {
+    inset: auto 0 0;
+    height: 100vh;
+    height: 100svh;
+  }
+
+  .resin-scroll-art__shape::after {
+    filter: drop-shadow(0 0 24px var(--resin-glow-color, rgba(110, 220, 255, 0.72)));
+  }
+
   .resin-scroll-art__shape {
     width: clamp(120px, 39vw, 165px);
   }
