@@ -1953,10 +1953,14 @@ select {
 }
 
 .hero-content> :nth-child(4) {
-  animation-delay: 460ms;
+  animation-delay: 400ms;
 }
 
 .hero-content> :nth-child(5) {
+  animation-delay: 460ms;
+}
+
+.hero-content> :nth-child(6) {
   animation-delay: 560ms;
 }
 
@@ -2146,6 +2150,14 @@ body {
   color: rgba(244, 242, 237, 0.78);
   font-size: 16px;
   line-height: 1.65;
+}
+
+.hero-value-line {
+  margin: -18px 0 18px;
+  color: var(--text-light-muted);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
 }
 
 .btn-hero {
@@ -3197,6 +3209,214 @@ body {
   .product-detail-actions {
     grid-template-columns: 1fr;
     margin-top: 0;
+  }
+}
+
+.marketing-stats {
+  padding-block: 36px;
+  background: var(--bg-secondary);
+  border-block: 1px solid var(--border-color);
+}
+
+.marketing-stats-title {
+  margin: 0 0 24px;
+  font-family: var(--font-serif);
+  font-size: clamp(24px, 2.5vw, 32px);
+  font-weight: 400;
+  text-align: center;
+}
+
+.marketing-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--gutter);
+}
+
+.marketing-stat {
+  min-width: 0;
+  padding-left: 16px;
+  border-left: 1px solid var(--border-color);
+  text-align: center;
+}
+
+.marketing-stat:first-child {
+  border-left: 0;
+}
+
+.marketing-stat-number,
+.marketing-stat-label {
+  display: block;
+}
+
+.marketing-stat-number {
+  font-family: var(--font-serif);
+  font-size: clamp(25px, 2.7vw, 36px);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.marketing-stat-label {
+  margin-top: 7px;
+  color: var(--text-muted);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.order-guide {
+  background: var(--bg-secondary);
+  border-block: 1px solid var(--border-color);
+}
+
+.order-guide .section-header-center {
+  margin-bottom: 28px;
+}
+
+.order-guide-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--gutter);
+  margin: 0 0 32px;
+  padding-left: 24px;
+}
+
+.order-guide-steps li {
+  padding: 16px 14px 0 4px;
+  border-top: 1px solid var(--border-color);
+}
+
+.order-guide-steps li::marker {
+  color: var(--accent-brass);
+  font-family: var(--font-serif);
+  font-size: 20px;
+}
+
+.order-guide-steps p {
+  margin: 0;
+  line-height: 1.65;
+}
+
+.order-guide-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.order-guide-shopee {
+  border-color: var(--border-color);
+  background: transparent;
+  color: var(--text-primary);
+}
+
+.order-guide-shopee:hover {
+  border-color: var(--accent-brass);
+  color: var(--accent-brass);
+}
+
+.marketing-faq-title {
+  margin: 0 0 30px;
+  text-align: center;
+}
+
+.marketing-faq-list {
+  border-top: 1px solid var(--border-color);
+}
+
+.marketing-faq-item {
+  border-bottom: 1px solid var(--border-color);
+}
+
+.marketing-faq-item summary {
+  position: relative;
+  padding: 18px 32px 18px 0;
+  cursor: pointer;
+  font-weight: 500;
+  list-style: none;
+}
+
+.marketing-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.marketing-faq-item summary::after {
+  position: absolute;
+  top: 50%;
+  right: 2px;
+  content: "+";
+  transform: translateY(-50%);
+  color: var(--text-muted);
+}
+
+.marketing-faq-item[open] summary::after {
+  content: "−";
+}
+
+.marketing-faq-item p {
+  margin: 0;
+  padding: 0 32px 20px 0;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.product-detail-share {
+  grid-column: 1 / -1;
+  justify-self: start;
+  padding: 3px 0 4px;
+  border: 0;
+  border-bottom: 1px solid var(--border-color);
+  background: transparent;
+  color: var(--text-muted);
+  font: inherit;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: color var(--dur-fast) var(--ease-luxury), border-color var(--dur-fast) var(--ease-luxury);
+}
+
+.product-detail-share:hover {
+  border-color: var(--accent-brass);
+  color: var(--accent-brass);
+}
+
+@media (max-width: 860px) {
+  .marketing-stats-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    row-gap: 24px;
+  }
+
+  .order-guide-steps {
+    gap: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .marketing-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 12px;
+  }
+
+  .marketing-stat {
+    padding-left: 8px;
+  }
+
+  .marketing-stat:nth-child(odd) {
+    border-left: 0;
+    padding-left: 0;
+  }
+
+  .marketing-stat:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .order-guide-steps {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .order-guide-actions {
+    align-items: stretch;
+    flex-direction: column;
   }
 }
 

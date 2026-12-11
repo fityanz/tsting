@@ -131,7 +131,21 @@
       "Karya peta kepulauan Indonesia dari perpaduan limbah kayu jati dan resin buatan Bjo Furface": "Indonesian Archipelago artwork made by BJO Furface from reclaimed teak and resin",
       "Eksplorasi Kriya": "Craft Exploration", "Setiap alur serat kayu jati dan resin menghasilkan komposisi motif alami yang tidak identik satu sama lain.": "Every teak grain and resin flow creates a naturally distinct composition.",
       "Tampilkan foto 1 dari 4": "Show photo 1 of 4", "Tampilkan foto 2 dari 4": "Show photo 2 of 4", "Tampilkan foto 3 dari 4": "Show photo 3 of 4", "Tampilkan foto 4 dari 4": "Show photo 4 of 4",
-      "Tampilkan foto 2 dari 5": "Show photo 2 of 5", "Tampilkan foto 3 dari 5": "Show photo 3 of 5", "Tampilkan foto 4 dari 5": "Show photo 4 of 5", "Tampilkan foto 5 dari 5": "Show photo 5 of 5"
+      "Tampilkan foto 2 dari 5": "Show photo 2 of 5", "Tampilkan foto 3 dari 5": "Show photo 3 of 5", "Tampilkan foto 4 dari 5": "Show photo 4 of 5", "Tampilkan foto 5 dari 5": "Show photo 5 of 5",
+      "Best Price, Best Product": "Best Price, Best Product", "BJO dalam Angka": "BJO in Numbers",
+      "2018": "2018", "±60": "±60", "2": "2", "±25": "±25", "800–1.000": "800–1.000",
+      "Sejak": "Since", "Gerai": "Outlets", "Negara ekspor: Singapura & Turki": "Export countries: Singapore & Turkey", "Tim": "Team members", "Tas per bulan": "Bags per month",
+      "Cara Memesan": "How to Order", "Pilih produk di katalog.": "Choose a product in the catalog.",
+      "Klik “Tanya via WhatsApp” atau buka Shopee.": "Tap “Ask via WhatsApp” or open Shopee.",
+      "Konfirmasi pesanan dengan admin.": "Confirm your order with the admin.",
+      "Pertanyaan yang Sering Diajukan": "Frequently Asked Questions",
+      "Apakah tiap produk benar-benar berbeda?": "Is every product truly different?",
+      "Ya. Motif serat kayu jati dan resinnya tidak pernah berulang identik, sesuai tagline One Product for One Person.": "Yes. The teak wood grain and resin pattern never repeat identically, in line with the One Product for One Person tagline.",
+      "Apakah bisa pesan custom?": "Can I order a custom product?",
+      "Bisa, minimal sekitar 20 pcs. Detailnya dikonfirmasi lewat WhatsApp.": "Yes, with a minimum of around 20 pieces. Details are confirmed via WhatsApp.",
+      "Terbuat dari apa?": "What is it made of?", "Limbah kayu jati Alas Roban dan resin.": "Teak wood waste from Alas Roban and resin.",
+      "Di mana bisa membeli?": "Where can I buy?", "Lihat dulu di Instagram @bjofurface, lalu lanjut ke WhatsApp atau Shopee.": "Start on Instagram @bjofurface, then continue via WhatsApp or Shopee.",
+      "Bagikan": "Share", "Bagikan produk {product}: {url}": "Share {product}: {url}"
     }
   };
   Object.keys(I18N.en).forEach((key) => { I18N.id[key] = key; });
@@ -1059,6 +1073,7 @@
           <div class="product-detail-actions">
             <a class="btn btn-dark" id="product-detail-whatsapp" href="#" target="_blank" rel="noopener noreferrer">Tanya via WhatsApp</a>
             <a class="btn btn-detail-secondary" id="product-detail-shopee" href="#" target="_blank" rel="noopener noreferrer">Lihat di Shopee</a>
+            <button class="product-detail-share" type="button" data-detail-share data-i18n="Bagikan">Bagikan</button>
           </div>
         </section>
       </div>`;
@@ -1131,6 +1146,25 @@
     dialog.querySelector("[data-detail-close]").addEventListener("click", () => dialog.close());
     dialog.querySelector("[data-detail-prev]").addEventListener("click", () => showPhoto(activePhotoIndex - 1));
     dialog.querySelector("[data-detail-next]").addEventListener("click", () => showPhoto(activePhotoIndex + 1));
+    dialog.querySelector("[data-detail-share]").addEventListener("click", async () => {
+      if (!activeProduct) return;
+      const shareUrl = window.location.href;
+      if (typeof navigator.share === "function") {
+        try {
+          await navigator.share({ title: activeProduct.name, text: activeProduct.name, url: shareUrl });
+        } catch (error) {
+          if (error.name !== "AbortError") console.warn("Product sharing was unavailable.", error);
+        }
+        return;
+      }
+
+      const message = translation("Bagikan produk {product}: {url}")
+        .replace("{product}", activeProduct.name)
+        .replace("{url}", shareUrl);
+      const whatsappUrl = new URL(buildWhatsAppProductUrl(activeProduct));
+      whatsappUrl.searchParams.set("text", message);
+      window.open(whatsappUrl.toString(), "_blank", "noopener,noreferrer");
+    });
     dialog.addEventListener("click", (event) => {
       if (event.target === dialog) dialog.close();
     });
