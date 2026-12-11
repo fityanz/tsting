@@ -906,13 +906,13 @@ select {
   height: 6px;
   border-top: 1px solid currentColor;
   border-right: 1px solid currentColor;
-  transform: rotate(45deg);
+  transform: translateX(-2px) rotate(45deg);
   transition: transform 250ms var(--ease-luxury);
 }
 
 .product-card-trigger:hover .product-card-cue::after,
 .product-card-trigger:focus-visible .product-card-cue::after {
-  transform: translateX(3px) rotate(45deg);
+  transform: translateX(1px) rotate(45deg);
 }
 
 .product-category-label {
@@ -3021,6 +3021,33 @@ body {
   padding: clamp(34px, 5vw, 64px) clamp(26px, 4vw, 52px) 32px;
 }
 
+.product-detail-content,
+.product-detail-shell {
+  scrollbar-width: thin;
+  scrollbar-color: var(--text-muted) transparent;
+}
+
+.product-detail-content::-webkit-scrollbar,
+.product-detail-shell::-webkit-scrollbar {
+  width: 6px;
+}
+
+.product-detail-content::-webkit-scrollbar-track,
+.product-detail-shell::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.product-detail-content::-webkit-scrollbar-thumb,
+.product-detail-shell::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: var(--text-muted);
+}
+
+.product-detail-content::-webkit-scrollbar-thumb:hover,
+.product-detail-shell::-webkit-scrollbar-thumb:hover {
+  background: var(--text-primary);
+}
+
 .product-detail-content h2 {
   max-width: 440px;
   margin: 12px 36px 10px 0;
@@ -3106,6 +3133,16 @@ body {
 .product-detail-actions .btn-detail-secondary:hover {
   border-color: var(--accent-brass);
   color: var(--accent-brass);
+}
+
+@media (min-width: 761px) {
+  .product-detail-actions {
+    position: sticky;
+    z-index: 1;
+    bottom: 0;
+    padding-top: 12px;
+    background: var(--bg-primary);
+  }
 }
 
 @media (max-width: 760px) {

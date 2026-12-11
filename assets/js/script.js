@@ -1040,8 +1040,8 @@
         <section class="product-detail-gallery" aria-label="Foto produk">
           <div class="product-detail-main-image">
             <img id="product-detail-image" src="" alt="">
-            <button class="product-detail-arrow product-detail-prev" type="button" data-detail-prev aria-label="Foto sebelumnya">‹</button>
-            <button class="product-detail-arrow product-detail-next" type="button" data-detail-next aria-label="Foto berikutnya">›</button>
+            <button class="product-detail-arrow product-detail-prev" type="button" data-detail-prev aria-label="Foto sebelumnya"></button>
+            <button class="product-detail-arrow product-detail-next" type="button" data-detail-next aria-label="Foto berikutnya"></button>
             <span class="product-detail-photo-count" id="product-detail-photo-count" aria-live="polite"></span>
           </div>
           <div class="product-detail-thumbnails" id="product-detail-thumbnails" aria-label="Pilih foto produk"></div>
