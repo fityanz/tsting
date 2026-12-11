@@ -22,6 +22,7 @@
       "Geser produk ke kanan": "Scroll products right", "Daftar produk pilihan": "Featured products", "Katalog Terverifikasi": "Verified Collection",
       "Pilihan Karya": "Featured Pieces", "Unggulan": "Featured", "Semua Karya": "All Pieces", "Semua": "All",
       "Tas Kayu": "Wooden Bags", "Jam Tangan": "Wristwatch", "Jam Dinding": "Wall Clock", "Jam & Jam Dinding": "Watches & Clocks", "Jam & Jam Dinding 3 Karya": "Watches & Clocks · 3 pieces",
+      "category:Jam & Jam Dinding": "Clocks & Watches",
       "Peralatan Dapur": "Kitchenware", "Tas Kayu 2 Karya": "Wooden Bags · 2 pieces", "Peralatan Dapur 2 Karya": "Kitchenware · 2 pieces",
       "Koleksi Bjo Furface": "The BJO Furface Collection", "Lihat detail": "View details", "Lihat seluruh katalog produk": "Explore the full collection",
       "Katalog Karya": "The Collection", "Koleksi Produk": "Our Collection", "Katalog Produk": "Product Collection",
@@ -135,7 +136,7 @@
   };
   Object.keys(I18N.en).forEach((key) => { I18N.id[key] = key; });
   Object.assign(I18N.id, {
-    "category:Tas Kayu": "Tas Kayu", "category:Peralatan Dapur": "Peralatan Dapur", "category:Jam Dinding": "Jam Dinding", "category:Jam Tangan": "Jam Tangan",
+    "category:Tas Kayu": "Tas Kayu", "category:Peralatan Dapur": "Peralatan Dapur", "category:Jam Dinding": "Jam Dinding", "category:Jam Tangan": "Jam Tangan", "category:Jam & Jam Dinding": "Jam & Jam Dinding",
     "Pemba Abstrack.description": "Tas kayu yang merayakan keunikan, ketidaksempurnaan yang harmonis, dan kebebasan berekspresi melalui perpaduan kayu jati dan resin. Bahan bakunya limbah kayu jati dari kawasan Alas Roban, terutama limbah akar, yang dipadukan dengan resin; guratan alaminya berbeda di setiap potongan, jadi tidak ada dua produk yang sama persis.",
     "Lucia Island New Natural.description": "Tas kayu yang memadukan keindahan sederhana dengan keunikan serat alami dan resin. Setiap susunan material membentuk karakter yang berbeda. Bahan bakunya limbah kayu jati dari kawasan Alas Roban, terutama limbah akar, yang dipadukan dengan resin; guratan alaminya berbeda di setiap potongan, jadi tidak ada dua produk yang sama persis.",
     "Telenan Island.description": "Perpaduan fungsi dan seni dalam satu peralatan dapur. Garis resin dan serat kayu jati membentuk komposisi yang khas pada setiap karya. Bahan bakunya limbah kayu jati dari kawasan Alas Roban, terutama limbah akar, yang dipadukan dengan resin; guratan alaminya berbeda di setiap potongan, jadi tidak ada dua produk yang sama persis.",
@@ -158,6 +159,7 @@
     const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
     let node;
     while ((node = walker.nextNode())) {
+      if (node.parentElement?.id === "catalog-status") continue;
       const rawText = node.nodeValue;
       const key = translatedTextKeys.get(node) || node.parentElement?.dataset.i18n || rawText.trim().replace(/\s+/g, " ");
       if (!key || !I18N.en[key]) continue;
@@ -536,12 +538,12 @@
       return typeof image.decode === "function"
         ? image.decode().catch(() => undefined)
         : new Promise((resolve) => {
-            if (image.complete) resolve();
-            else {
-              image.addEventListener("load", resolve, { once: true });
-              image.addEventListener("error", resolve, { once: true });
-            }
-          });
+          if (image.complete) resolve();
+          else {
+            image.addEventListener("load", resolve, { once: true });
+            image.addEventListener("error", resolve, { once: true });
+          }
+        });
     })).then(() => resinArt.classList.add("is-ready"));
 
     let previousY = window.scrollY;
@@ -1003,6 +1005,8 @@
           : `Menampilkan ${filtered.length} produk (${activeCategory})`;
       }
     }
+
+    window.addEventListener("bjo:languagechange", renderCatalog);
 
     filterBtns.forEach((btn) => {
       btn.addEventListener("click", () => {
