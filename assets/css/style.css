@@ -892,10 +892,10 @@ select {
   right: 12px;
   width: 46px;
   height: 46px;
-  overflow: hidden;
   border-radius: 50%;
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.34);
-  transform: rotate(7deg);
+  transform: rotate(7deg) translateZ(0);
+  backface-visibility: hidden;
 }
 
 .product-one-of-one-pin__image {
@@ -904,24 +904,24 @@ select {
   height: 100%;
   border-radius: 50%;
   object-fit: cover;
+  backface-visibility: hidden;
 }
 
 .product-one-of-one-pin::after {
   position: absolute;
-  top: -20%;
-  bottom: -20%;
-  left: 0;
-  width: 72%;
+  inset: 0;
+  border-radius: 50%;
   background: linear-gradient(120deg, transparent 30%, rgba(255, 255, 255, 0.45) 50%, transparent 70%);
+  background-size: 250% 100%;
+  background-repeat: no-repeat;
   content: "";
   pointer-events: none;
-  transform: translateX(-150%);
   animation: product-pin-sheen 4s ease-in-out infinite;
 }
 
 @keyframes product-pin-sheen {
   0% {
-    transform: translateX(-150%);
+    background-position: 150% 0;
     opacity: 0;
   }
 
@@ -930,12 +930,12 @@ select {
   }
 
   25% {
-    transform: translateX(190%);
+    background-position: -50% 0;
     opacity: 0;
   }
 
   100% {
-    transform: translateX(190%);
+    background-position: -50% 0;
     opacity: 0;
   }
 }
