@@ -470,6 +470,20 @@
       media.appendChild(hoverImg);
     }
 
+    const oneOfOnePin = document.createElement("span");
+    oneOfOnePin.className = "product-one-of-one-pin";
+    const pinNumberStart = document.createElement("span");
+    pinNumberStart.className = "product-one-of-one-pin__number";
+    pinNumberStart.textContent = "1";
+    const pinConnector = document.createElement("span");
+    pinConnector.className = "product-one-of-one-pin__connector";
+    pinConnector.textContent = "of";
+    const pinNumberEnd = document.createElement("span");
+    pinNumberEnd.className = "product-one-of-one-pin__number";
+    pinNumberEnd.textContent = "1";
+    oneOfOnePin.append(pinNumberStart, document.createTextNode(" "), pinConnector, document.createTextNode(" "), pinNumberEnd);
+    media.appendChild(oneOfOnePin);
+
     trigger.appendChild(media);
 
     const info = document.createElement("div");
