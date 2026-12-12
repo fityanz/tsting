@@ -890,12 +890,12 @@ select {
   z-index: 4;
   top: 12px;
   right: 12px;
-  width: 30px;
-  height: 30px;
+  width: 46px;
+  height: 46px;
   overflow: hidden;
   border-radius: 50%;
-  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.34));
-  transform: rotate(-7deg);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.34);
+  transform: rotate(7deg);
 }
 
 .product-one-of-one-pin__image {
@@ -942,8 +942,8 @@ select {
 
 @media (max-width: 640px) {
   .product-one-of-one-pin {
-    width: 28px;
-    height: 28px;
+    width: 42px;
+    height: 42px;
   }
 }
 
