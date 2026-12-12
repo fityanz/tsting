@@ -472,16 +472,11 @@
 
     const oneOfOnePin = document.createElement("span");
     oneOfOnePin.className = "product-one-of-one-pin";
-    const pinNumberStart = document.createElement("span");
-    pinNumberStart.className = "product-one-of-one-pin__number";
-    pinNumberStart.textContent = "1";
-    const pinConnector = document.createElement("span");
-    pinConnector.className = "product-one-of-one-pin__connector";
-    pinConnector.textContent = "of";
-    const pinNumberEnd = document.createElement("span");
-    pinNumberEnd.className = "product-one-of-one-pin__number";
-    pinNumberEnd.textContent = "1";
-    oneOfOnePin.append(pinNumberStart, document.createTextNode(" "), pinConnector, document.createTextNode(" "), pinNumberEnd);
+    const pinImage = document.createElement("img");
+    pinImage.src = "assets/img/pin-1-of-1.png";
+    pinImage.alt = "1 of 1";
+    pinImage.className = "product-one-of-one-pin__image";
+    oneOfOnePin.appendChild(pinImage);
     media.appendChild(oneOfOnePin);
 
     trigger.appendChild(media);

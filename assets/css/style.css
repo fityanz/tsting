@@ -890,43 +890,20 @@ select {
   z-index: 4;
   top: 12px;
   right: 12px;
-  display: flex;
-  width: 60px;
-  height: 60px;
-  align-items: center;
-  justify-content: center;
-  gap: 2px;
+  width: 30px;
+  height: 30px;
   overflow: hidden;
-  border: 1px solid rgba(74, 55, 18, 0.82);
   border-radius: 50%;
-  background: linear-gradient(135deg, #7A5E1E 0%, #9A7B2D 22%, #E8C96A 43%, #FFF0B8 52%, #B69119 72%, #6E5518 100%);
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.36), inset 0 0 0 1px rgba(255, 239, 183, 0.44), inset 0 1px 2px rgba(255, 255, 255, 0.55);
-  color: #1A1710;
-  line-height: 1;
-  text-align: center;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.34));
   transform: rotate(-7deg);
 }
 
-.product-one-of-one-pin__number {
-  font-size: 20px;
-  font-weight: 800;
-}
-
-.product-one-of-one-pin__connector {
-  font-size: 11px;
-  font-weight: 600;
-}
-
-.product-one-of-one-pin::before {
-  position: absolute;
-  top: 3px;
-  right: 6px;
-  left: 6px;
-  height: 10px;
+.product-one-of-one-pin__image {
+  display: block;
+  width: 100%;
+  height: 100%;
   border-radius: 50%;
-  background: linear-gradient(to bottom, rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0));
-  content: "";
-  pointer-events: none;
+  object-fit: cover;
 }
 
 .product-one-of-one-pin::after {
@@ -965,12 +942,8 @@ select {
 
 @media (max-width: 640px) {
   .product-one-of-one-pin {
-    width: 56px;
-    height: 56px;
-  }
-
-  .product-one-of-one-pin__number {
-    font-size: 19px;
+    width: 28px;
+    height: 28px;
   }
 }
 
