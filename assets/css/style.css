@@ -1820,6 +1820,48 @@ select {
   color: var(--text-light);
 }
 
+.footer-social-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-social-link {
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 44px;
+  border: 1px solid var(--text-light-muted);
+  border-radius: 6px;
+  color: var(--text-light-muted);
+  transition: color var(--dur-fast) var(--ease-luxury), border-color var(--dur-fast) var(--ease-luxury);
+}
+
+.footer-social-link svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.footer-social-link:hover {
+  border-color: var(--accent-brass);
+  color: var(--accent-brass);
+}
+
+.footer-social-link:focus-visible {
+  outline: 2px solid var(--accent-brass);
+  outline-offset: 4px;
+}
+
 .footer-bottom {
   padding-top: 28px;
   display: flex;
