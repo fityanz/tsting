@@ -38,6 +38,62 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--text-muted) transparent;
+}
+
+html::-webkit-scrollbar {
+  width: 6px;
+}
+
+html::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+html::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: var(--text-muted);
+}
+
+html::-webkit-scrollbar-thumb:hover {
+  background: var(--text-primary);
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent-brass) 56%, white);
+  color: var(--text-primary);
+}
+
+.hero-title,
+.section-title,
+.page-title,
+.announcement-bar,
+.nav-link,
+.mobile-nav-link,
+.language-switch,
+.nav-toggle,
+.drawer-close,
+.btn,
+.hero-arrow,
+.hero-dot,
+.circle-arrow-btn,
+.back-to-top,
+.product-card,
+.product-card-cue,
+.product-badge,
+.product-one-of-one-pin,
+.marketing-stats-title,
+.marketing-stat-number,
+.marketing-stat-label,
+.shopee-rating-badge,
+.footer-heading,
+.footer-links,
+.footer-social-link,
+.footer-map-link,
+.contact-label,
+.contact-map-link {
+  -webkit-user-select: none;
+  user-select: none;
 }
 
 body {
@@ -57,6 +113,21 @@ img {
   display: block;
   max-width: 100%;
   height: auto;
+}
+
+img,
+picture,
+figure,
+.hero-slides,
+.hero-slide,
+.product-media,
+.gallery-item {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+img::selection {
+  background: transparent;
 }
 
 a {
@@ -1822,6 +1893,46 @@ select {
   color: var(--text-light-muted);
   font-size: 14.5px;
   max-width: 380px;
+}
+
+.footer-map-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 12px;
+  padding: 6px 10px;
+  border: 1px solid var(--text-light-muted);
+  border-radius: 6px;
+  color: var(--text-light-muted);
+  font-size: 12px;
+  line-height: 1.4;
+  transition: color var(--dur-fast) var(--ease-luxury), border-color var(--dur-fast) var(--ease-luxury);
+}
+
+.footer-map-link svg,
+.contact-map-link svg {
+  width: 17px;
+  height: 17px;
+  flex: 0 0 auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.footer-map-link:hover {
+  color: var(--accent-brass);
+  border-color: var(--accent-brass);
+}
+
+.footer-map-link:focus-visible {
+  outline: 2px solid var(--accent-brass);
+  outline-offset: 3px;
+}
+
+.contact-map-link {
+  margin-top: 12px;
 }
 
 .footer-heading {
