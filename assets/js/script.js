@@ -82,7 +82,7 @@
       "Rangkaian produk kriya limbah kayu jati dan resin yang dikerjakan secara manual di Desa Kemiri Barat, Batang. Setiap unit membawa pola serat kayu yang berbeda.": "Handcrafted teak and resin pieces made in Kemiri Barat, Batang. Every piece carries a one-of-a-kind wood grain pattern.",
       "Filter berdasarkan kategori": "Filter by category", "Daftar dan filter produk": "Browse and filter products", "Urutkan:": "Sort by:", "Urutan Kurasi": "Curated order", "Harga: Terendah ke Tertinggi": "Price: Low to High", "Harga: Tertinggi ke Terendah": "Price: High to Low", "Nama: A – Z": "Name: A–Z",
       "Menampilkan 7 produk": "Showing 7 products", "Harga dan ketersediaan dapat berubah. Silakan konfirmasi melalui WhatsApp.": "Prices and availability may change. Please confirm via WhatsApp.", "Filter dan pengurutan memerlukan JavaScript. Semua produk tetap tercantum di atas.": "Filtering and sorting require JavaScript. All products are listed above.",
-      "Bahan": "Materials", "Ukuran": "Dimensions", "Setiap karya memiliki alur serat dan komposisi resin yang khas. Konfirmasi harga dan ketersediaan melalui WhatsApp.": "Every piece has its own grain and resin composition. Please confirm price and availability via WhatsApp.", "Tanya via WhatsApp": "Ask on WhatsApp", "Lihat di Shopee": "Shop on Shopee", "Tampilkan foto": "Show photo", "dari": "of",
+      "Bahan": "Materials", "Ukuran": "Dimensions", "Setiap karya memiliki alur serat dan komposisi resin yang khas. Konfirmasi harga dan ketersediaan melalui WhatsApp.": "Every piece has its own grain and resin composition. Please confirm price and availability via WhatsApp.", "Pesan via WhatsApp": "Order on WhatsApp", "Lihat di Shopee": "Shop on Shopee", "Tampilkan foto": "Show photo", "dari": "of",
       "Lihat eksplorasi di galeri": "Explore the gallery", "Mohon isi nama dan pesan Anda terlebih dahulu sebelum mengirim ke WhatsApp.": "Please enter your name and message before continuing to WhatsApp.",
       "Halo BJO Furface, saya ingin bertanya mengenai produk": "Hello BJO Furface, I’d like to ask about", "Halo BJO Furface, perkenalkan saya": "Hello BJO Furface, my name is",
       "Halo BJO Furface, saya ingin bertanya mengenai brand BJO Furface.": "Hello BJO Furface, I’d like to ask about the brand.", "Halo BJO Furface, saya ingin bertanya mengenai produk.": "Hello BJO Furface, I’d like to ask about your products.",
@@ -132,11 +132,12 @@
       "Eksplorasi Kriya": "Craft Exploration", "Setiap alur serat kayu jati dan resin menghasilkan komposisi motif alami yang tidak identik satu sama lain.": "Every teak grain and resin flow creates a naturally distinct composition.",
       "Tampilkan foto 1 dari 4": "Show photo 1 of 4", "Tampilkan foto 2 dari 4": "Show photo 2 of 4", "Tampilkan foto 3 dari 4": "Show photo 3 of 4", "Tampilkan foto 4 dari 4": "Show photo 4 of 4",
       "Tampilkan foto 2 dari 5": "Show photo 2 of 5", "Tampilkan foto 3 dari 5": "Show photo 3 of 5", "Tampilkan foto 4 dari 5": "Show photo 4 of 5", "Tampilkan foto 5 dari 5": "Show photo 5 of 5",
+      "★ 4.8 di Shopee": "★ 4.8 on Shopee", "Karya mulai Rp299.000.": "Pieces from Rp299,000.", "Motif hanya satu, tidak akan sama lagi.": "Only one of this pattern exists.",
       "Best Price, Best Product": "Best Price, Best Product", "BJO dalam Angka": "BJO in Numbers",
       "2018": "2018", "±60": "±60", "2": "2", "±25": "±25", "800–1.000": "800–1.000",
       "Sejak": "Since", "Gerai": "Outlets", "Negara ekspor: Singapura & Turki": "Export countries: Singapore & Turkey", "Tim": "Team members", "Tas per bulan": "Bags per month",
       "Cara Memesan": "How to Order", "Pilih produk di katalog.": "Choose a product in the catalog.",
-      "Klik “Tanya via WhatsApp” atau buka Shopee.": "Tap “Ask via WhatsApp” or open Shopee.",
+      "Klik “Pesan via WhatsApp” atau buka Shopee.": "Tap “Order via WhatsApp” or open Shopee.",
       "Konfirmasi pesanan dengan admin.": "Confirm your order with the admin.",
       "Pertanyaan yang Sering Diajukan": "Frequently Asked Questions",
       "Apakah tiap produk benar-benar berbeda?": "Is every product truly different?",
@@ -498,6 +499,12 @@
     price.className = "product-price";
     price.textContent = product.priceFormatted;
     info.appendChild(price);
+
+    const oneOfOneNote = document.createElement("p");
+    oneOfOneNote.className = "product-one-of-one-note";
+    oneOfOneNote.dataset.i18n = "Motif hanya satu, tidak akan sama lagi.";
+    oneOfOneNote.textContent = translation(oneOfOneNote.dataset.i18n);
+    info.appendChild(oneOfOneNote);
 
     const openCue = document.createElement("span");
     openCue.className = "product-card-cue";
@@ -1080,7 +1087,7 @@
           </dl>
           <p class="product-detail-note">Setiap karya memiliki alur serat dan komposisi resin yang khas. Konfirmasi harga dan ketersediaan melalui WhatsApp.</p>
           <div class="product-detail-actions">
-            <a class="btn btn-dark" id="product-detail-whatsapp" href="#" target="_blank" rel="noopener noreferrer">Tanya via WhatsApp</a>
+            <a class="btn btn-dark" id="product-detail-whatsapp" href="#" target="_blank" rel="noopener noreferrer">Pesan via WhatsApp</a>
             <a class="btn btn-detail-secondary" id="product-detail-shopee" href="#" target="_blank" rel="noopener noreferrer">Lihat di Shopee</a>
             <button class="product-detail-share" type="button" data-detail-share data-i18n="Bagikan">Bagikan</button>
           </div>
