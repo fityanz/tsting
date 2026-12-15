@@ -14,6 +14,9 @@
       "Sejak 2018, Kemiri Barat, Batang": "Since 2018 · Kemiri Barat, Batang", "Beranda": "Home", "Tentang": "About",
       "Tentang Kami": "About Us", "Produk": "Products", "Keunggulan": "Why BJO", "Galeri": "Gallery", "Kontak": "Contact",
       "Chat WhatsApp": "Chat on WhatsApp", "Tutup menu navigasi": "Close navigation menu", "Buka menu navigasi": "Open navigation menu",
+      "KARYA PILIHAN": "FEATURED PIECES", "Satu motif, satu pemilik.": "One pattern, one owner.",
+      "Lihat Katalog": "View Catalog", "Karya pilihan unggulan BJO Furface": "Featured pieces from BJO Furface",
+      "Tutup popup karya pilihan": "Close featured pieces dialog",
       "Menu seluler": "Mobile menu", "Navigasi utama": "Main navigation", "Navigasi seluler": "Mobile navigation",
       "Kembali ke atas halaman": "Back to top", "Informasi singkat brand": "Brand highlights", "Beranda BJO Furface": "BJO Furface home",
       "Sorotan koleksi utama BJO Furface": "BJO Furface collection highlights", "Kontrol slide hero": "Hero slide controls", "Pilih slide": "Choose a slide",
@@ -22,7 +25,7 @@
       "Geser produk ke kanan": "Scroll products right", "Daftar produk pilihan": "Featured products", "Katalog Terverifikasi": "Verified Collection",
       "Pilihan Karya": "Featured Pieces", "Unggulan": "Featured", "Semua Karya": "All Pieces", "Semua": "All",
       "Tas Kayu": "Wooden Bags", "Jam Tangan": "Wristwatch", "Jam Dinding": "Wall Clock", "Jam & Jam Dinding": "Watches & Clocks", "Jam & Jam Dinding 3 Karya": "Watches & Clocks · 3 pieces",
-      "category:Jam & Jam Dinding": "Clocks & Watches",
+      "category:Jam & Jam Dinding": "Watches & Clocks",
       "Peralatan Dapur": "Kitchenware", "Tas Kayu 2 Karya": "Wooden Bags · 2 pieces", "Peralatan Dapur 2 Karya": "Kitchenware · 2 pieces",
       "Koleksi BJO Furface": "The BJO Furface Collection", "Lihat detail": "View details", "Lihat seluruh katalog produk": "Explore the full collection",
       "Katalog Karya": "The Collection", "Koleksi Produk": "Our Collection", "Katalog Produk": "Product Collection",
@@ -36,7 +39,7 @@
       "Alur serat jati dan resin tidak pernah berulang identik.": "No two teak grains and resin patterns are ever alike.", "Limbah Jati Berkelanjutan": "Giving Teak a Second Life",
       "Memanfaatkan potongan kayu jati menjadi kriya bernilai guna.": "Reclaimed teak offcuts become enduring, functional pieces.", "Sejak 2018": "Since 2018",
       "Didirikan oleh Bejo Prichatianto di Desa Kemiri Barat.": "Founded by Bejo Prichatianto in Kemiri Barat.", "Bantuan & Navigasi": "Explore BJO", "Official Store Shopee": "Official Shopee Store",
-      "WhatsApp Admin": "WhatsApp Support", "Hak Cipta Dilindungi.": "All rights reserved.", "Katalog Resmi & Cerita Brand — Proyek UAS Web Programming": "Official Collection & Brand Story — Web Programming Project",
+      "WhatsApp Admin": "WhatsApp Support", "Hak Cipta Dilindungi.": "All rights reserved.", "Katalog Resmi & Cerita Brand": "Official Collection & Brand Story",
       "Tentang BJO Furface": "About BJO Furface", "Menghidupkan Kembali Limbah Kayu Jati": "Giving Reclaimed Teak a New Life",
       "Didirikan pada tahun 2018 oleh Bejo Prichatianto di Desa Kemiri Barat, Kecamatan Subah, Kabupaten Batang, BJO Furface merancang tas kayu dan perlengkapan fungsional dari limbah kayu jati kawasan Alas Roban. Nama BJO berasal dari nama pemiliknya, Bejo, sedangkan Furface berasal dari kata furnitur dan face.": "Founded in 2018 by Bejo Prichatianto in Kemiri Barat, Subah, Batang, BJO Furface creates wooden bags and functional pieces from reclaimed teak sourced near Alas Roban. BJO comes from its owner’s name, Bejo; Furface combines the words “furniture” and “face.”",
       "Akar Kriya di Kemiri Barat": "Rooted in Kemiri Barat", "Tahun Berdiri": "Established", "Pendiri": "Founder", "Lokasi Workshop": "Workshop Location", "Material Utama": "Main Materials",
@@ -78,11 +81,12 @@
       "Jelajahi karya": "Explore the pieces", "Koleksi Karya Utama BJO Furface": "BJO Furface collection highlights",
       "Instagram Utama: @bjofurface": "Main Instagram: @bjofurface", "Instagram Fashion: @bjofurface_fashion": "Fashion Instagram: @bjofurface_fashion",
       "Official Store Shopee: shopee.co.id/bjofurface": "Official Shopee Store: shopee.co.id/bjofurface",
-      "Foto produk": "Product photos", "Nama Anda": "Your Name", "Alamat Workshop": "Workshop Address", "Kanal Resmi & Marketplace": "Official Channels & Marketplace",
+      "Foto produk": "Product photos", "Nama Anda": "Your Name", "Alamat Workshop": "Workshop Address", "Buka di Google Maps": "Open in Google Maps", "Kanal Resmi & Marketplace": "Official Channels & Marketplace",
       "Rangkaian produk kriya limbah kayu jati dan resin yang dikerjakan secara manual di Desa Kemiri Barat, Batang. Setiap unit membawa pola serat kayu yang berbeda.": "Handcrafted teak and resin pieces made in Kemiri Barat, Batang. Every piece carries a one-of-a-kind wood grain pattern.",
       "Filter berdasarkan kategori": "Filter by category", "Daftar dan filter produk": "Browse and filter products", "Urutkan:": "Sort by:", "Urutan Kurasi": "Curated order", "Harga: Terendah ke Tertinggi": "Price: Low to High", "Harga: Tertinggi ke Terendah": "Price: High to Low", "Nama: A – Z": "Name: A–Z",
       "Menampilkan 7 produk": "Showing 7 products", "Harga dan ketersediaan dapat berubah. Silakan konfirmasi melalui WhatsApp.": "Prices and availability may change. Please confirm via WhatsApp.", "Filter dan pengurutan memerlukan JavaScript. Semua produk tetap tercantum di atas.": "Filtering and sorting require JavaScript. All products are listed above.",
-      "Bahan": "Materials", "Ukuran": "Dimensions", "Setiap karya memiliki alur serat dan komposisi resin yang khas. Konfirmasi harga dan ketersediaan melalui WhatsApp.": "Every piece has its own grain and resin composition. Please confirm price and availability via WhatsApp.", "Tanya via WhatsApp": "Ask on WhatsApp", "Lihat di Shopee": "Shop on Shopee", "Tampilkan foto": "Show photo", "dari": "of",
+      "Bahan": "Materials", "Ukuran": "Dimensions", "Setiap karya memiliki alur serat dan komposisi resin yang khas. Konfirmasi harga dan ketersediaan melalui WhatsApp.": "Every piece has its own grain and resin composition. Please confirm price and availability via WhatsApp.", "Pesan via WhatsApp": "Order on WhatsApp", "Lihat di Shopee": "Shop on Shopee", "Tampilkan foto": "Show photo", "dari": "of",
+      "Halo BJO Furface, saya ingin menanyakan karya pilihan.": "Hello BJO Furface, I’d like to ask about your featured pieces.",
       "Lihat eksplorasi di galeri": "Explore the gallery", "Mohon isi nama dan pesan Anda terlebih dahulu sebelum mengirim ke WhatsApp.": "Please enter your name and message before continuing to WhatsApp.",
       "Halo BJO Furface, saya ingin bertanya mengenai produk": "Hello BJO Furface, I’d like to ask about", "Halo BJO Furface, perkenalkan saya": "Hello BJO Furface, my name is",
       "Halo BJO Furface, saya ingin bertanya mengenai brand BJO Furface.": "Hello BJO Furface, I’d like to ask about the brand.", "Halo BJO Furface, saya ingin bertanya mengenai produk.": "Hello BJO Furface, I’d like to ask about your products.",
@@ -132,15 +136,16 @@
       "Eksplorasi Kriya": "Craft Exploration", "Setiap alur serat kayu jati dan resin menghasilkan komposisi motif alami yang tidak identik satu sama lain.": "Every teak grain and resin flow creates a naturally distinct composition.",
       "Tampilkan foto 1 dari 4": "Show photo 1 of 4", "Tampilkan foto 2 dari 4": "Show photo 2 of 4", "Tampilkan foto 3 dari 4": "Show photo 3 of 4", "Tampilkan foto 4 dari 4": "Show photo 4 of 4",
       "Tampilkan foto 2 dari 5": "Show photo 2 of 5", "Tampilkan foto 3 dari 5": "Show photo 3 of 5", "Tampilkan foto 4 dari 5": "Show photo 4 of 5", "Tampilkan foto 5 dari 5": "Show photo 5 of 5",
+      "★ 4.8 di Shopee": "★ 4.8 on Shopee", "Karya mulai Rp299.000.": "Pieces from Rp299,000.", "Motif hanya satu, tidak akan sama lagi.": "Only one of this pattern exists.",
       "Best Price, Best Product": "Best Price, Best Product", "BJO dalam Angka": "BJO in Numbers",
-      "2018": "2018", "±60": "±60", "2": "2", "±25": "±25", "800–1.000": "800–1.000",
+      "2018": "2018", "±60": "±60", "2": "2", "±25": "±25", "800–1.000": "800–1,000",
       "Sejak": "Since", "Gerai": "Outlets", "Negara ekspor: Singapura & Turki": "Export countries: Singapore & Turkey", "Tim": "Team members", "Tas per bulan": "Bags per month",
       "Cara Memesan": "How to Order", "Pilih produk di katalog.": "Choose a product in the catalog.",
-      "Klik “Tanya via WhatsApp” atau buka Shopee.": "Tap “Ask via WhatsApp” or open Shopee.",
+      "Klik “Pesan via WhatsApp” atau buka Shopee.": "Tap “Order via WhatsApp” or open Shopee.",
       "Konfirmasi pesanan dengan admin.": "Confirm your order with the admin.",
       "Pertanyaan yang Sering Diajukan": "Frequently Asked Questions",
       "Apakah tiap produk benar-benar berbeda?": "Is every product truly different?",
-      "Ya. Motif serat kayu jati dan resinnya tidak pernah berulang identik, sesuai tagline One Product for One Person.": "Yes. The teak wood grain and resin pattern never repeat identically, in line with the One Product for One Person tagline.",
+      "Ya. Motif serat kayu jati dan resinnya tidak pernah berulang identik, sesuai tagline One Product For One Person.": "Yes. The teak wood grain and resin pattern never repeat identically, in line with the One Product For One Person tagline.",
       "Apakah bisa pesan custom?": "Can I order a custom product?",
       "Bisa, minimal sekitar 20 pcs. Detailnya dikonfirmasi lewat WhatsApp.": "Yes, with a minimum of around 20 pieces. Details are confirmed via WhatsApp.",
       "Terbuat dari apa?": "What is it made of?", "Limbah kayu jati Alas Roban dan resin.": "Teak wood waste from Alas Roban and resin.",
@@ -498,6 +503,12 @@
     price.className = "product-price";
     price.textContent = product.priceFormatted;
     info.appendChild(price);
+
+    const oneOfOneNote = document.createElement("p");
+    oneOfOneNote.className = "product-one-of-one-note";
+    oneOfOneNote.dataset.i18n = "Motif hanya satu, tidak akan sama lagi.";
+    oneOfOneNote.textContent = translation(oneOfOneNote.dataset.i18n);
+    info.appendChild(oneOfOneNote);
 
     const openCue = document.createElement("span");
     openCue.className = "product-card-cue";
@@ -1080,7 +1091,7 @@
           </dl>
           <p class="product-detail-note">Setiap karya memiliki alur serat dan komposisi resin yang khas. Konfirmasi harga dan ketersediaan melalui WhatsApp.</p>
           <div class="product-detail-actions">
-            <a class="btn btn-dark" id="product-detail-whatsapp" href="#" target="_blank" rel="noopener noreferrer">Tanya via WhatsApp</a>
+            <a class="btn btn-dark" id="product-detail-whatsapp" href="#" target="_blank" rel="noopener noreferrer">Pesan via WhatsApp</a>
             <a class="btn btn-detail-secondary" id="product-detail-shopee" href="#" target="_blank" rel="noopener noreferrer">Lihat di Shopee</a>
             <button class="product-detail-share" type="button" data-detail-share data-i18n="Bagikan">Bagikan</button>
           </div>
@@ -1181,6 +1192,96 @@
       if (lastTrigger?.isConnected) lastTrigger.focus();
       activeProduct = null;
     });
+  }
+
+  /* 7. Session-only featured pieces popup for the homepage. */
+  function initFeaturedPiecesPopup() {
+    const dialog = document.getElementById("featured-piece-dialog");
+    if (!dialog) return;
+
+    const storageKey = "bjo-featured-pieces-shown";
+    try {
+      if (sessionStorage.getItem(storageKey) === "true") return;
+    } catch (_error) {
+      // Keep the popup usable when browser storage is unavailable.
+    }
+
+    const productList = dialog.querySelector("[data-featured-popup-products]");
+    const closeButton = dialog.querySelector("[data-featured-dialog-close]");
+    const whatsappLink = dialog.querySelector("[data-featured-whatsapp]");
+    if (!productList || !closeButton || !whatsappLink) return;
+
+    PRODUCTS.filter((product) => product.badge === "UNGGULAN").forEach((product) => {
+      const item = document.createElement("article");
+      item.className = "featured-piece-item";
+
+      const image = document.createElement("img");
+      image.src = product.image;
+      image.alt = product.name;
+      image.loading = "lazy";
+      item.appendChild(image);
+
+      const details = document.createElement("div");
+      details.className = "featured-piece-item__details";
+
+      const name = document.createElement("h3");
+      name.textContent = product.name;
+      details.appendChild(name);
+
+      const price = document.createElement("p");
+      price.className = "featured-piece-item__price";
+      price.textContent = product.priceFormatted;
+      details.appendChild(price);
+
+      const note = document.createElement("p");
+      note.className = "featured-piece-item__note";
+      note.dataset.i18n = "Motif hanya satu, tidak akan sama lagi.";
+      note.textContent = translation(note.dataset.i18n);
+      details.appendChild(note);
+
+      item.appendChild(details);
+      productList.appendChild(item);
+    });
+
+    function updateWhatsAppLink() {
+      const message = translation("Halo BJO Furface, saya ingin menanyakan karya pilihan.");
+      whatsappLink.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+    }
+    updateWhatsAppLink();
+    window.addEventListener("bjo:languagechange", updateWhatsAppLink);
+
+    function hasBlockingOverlay() {
+      const productDialog = document.getElementById("product-detail-dialog");
+      const drawer = document.getElementById("mobile-drawer");
+      return Boolean(productDialog?.open || drawer?.classList.contains("is-open"));
+    }
+
+    let previousFocus = null;
+    function openWhenAvailable() {
+      if (hasBlockingOverlay()) {
+        window.setTimeout(openWhenAvailable, 350);
+        return;
+      }
+
+      previousFocus = document.activeElement;
+      try {
+        sessionStorage.setItem(storageKey, "true");
+      } catch (_error) {
+        // The popup still stays single-use for this page lifetime.
+      }
+      dialog.showModal();
+      closeButton.focus();
+    }
+
+    closeButton.addEventListener("click", () => dialog.close());
+    dialog.addEventListener("click", (event) => {
+      if (event.target === dialog) dialog.close();
+    });
+    dialog.addEventListener("close", () => {
+      if (previousFocus?.isConnected) previousFocus.focus({ preventScroll: true });
+    });
+
+    window.setTimeout(openWhenAvailable, 700);
   }
 
   /* 7. Galeri Filter & Keyboard-Accessible Lightbox */
@@ -1394,6 +1495,7 @@
     initFeaturedSection();
     initProductCatalogPage();
     initProductDetails();
+    initFeaturedPiecesPopup();
     initGalleryAndLightbox();
     initContactForm();
     initScrollReveal();

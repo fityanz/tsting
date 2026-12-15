@@ -5,11 +5,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
-    <link rel="preload" as="image" href="assets/img/resin-accent-top-4.png" fetchpriority="high">
-    <link rel="preload" as="image" href="assets/img/resin-accent-bottom-4.png" fetchpriority="high">
+    <link rel="preload" as="image" href="assets/img/resin-accent-top-4.png">
+    <link rel="preload" as="image" href="assets/img/resin-accent-bottom-4.png">
     <title data-i18n="BJO Furface — One Product For One Person | Kerajinan Limbah Kayu Jati">BJO Furface — One Product For One Person | Kerajinan Limbah Kayu Jati</title>
     <meta name="description"
         content="BJO Furface adalah brand tas kayu dan kerajinan dari limbah kayu jati asal Desa Kemiri Barat, Subah, Kabupaten Batang sejak 2018. One Product For One Person.">
+    <meta property="og:title" content="BJO Furface — One Product For One Person | Kerajinan Limbah Kayu Jati">
+    <meta property="og:description" content="BJO Furface adalah brand tas kayu dan kerajinan dari limbah kayu jati asal Desa Kemiri Barat, Subah, Kabupaten Batang sejak 2018. One Product For One Person.">
+    <meta property="og:image" content="https://bjo-furface.bisdigspace.id/assets/img/pemba-abstrack.jpg">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -143,6 +148,9 @@
                     <div class="marketing-stat"><span class="marketing-stat-number" data-i18n="±25">±25</span><span class="marketing-stat-label" data-i18n="Tim">Tim</span></div>
                     <div class="marketing-stat"><span class="marketing-stat-number" data-i18n="800–1.000">800–1.000</span><span class="marketing-stat-label" data-i18n="Tas per bulan">Tas per bulan</span></div>
                 </div>
+                <a class="shopee-rating-badge" href="https://shopee.co.id/bjofurface" target="_blank" rel="noopener noreferrer" aria-label="★ 4.8 di Shopee" data-i18n-aria-label="★ 4.8 di Shopee">
+                    <span data-i18n="★ 4.8 di Shopee">★ 4.8 di Shopee</span>
+                </a>
             </div>
         </section>
 
@@ -153,6 +161,7 @@
                     <div>
                         <span class="eyebrow-accent" data-i18n="Katalog Terverifikasi">Katalog Terverifikasi</span>
                         <h2 id="heading-featured" class="section-title" data-i18n="Pilihan Karya">Pilihan Karya</h2>
+                        <p class="price-anchor" data-i18n="Karya mulai Rp299.000.">Karya mulai Rp299.000.</p>
                     </div>
 
                     <div class="featured-toolbar">
@@ -369,6 +378,10 @@
                         Dukuh Kemiri Utara, RT 03 RW 03 No. 23, Desa Kemiri Barat, Kecamatan Subah, Kabupaten Batang,
                         Jawa Tengah 51262
                     </address>
+                    <a class="footer-map-link" href="https://www.google.com/maps/search/?api=1&query=Dukuh+Kemiri+Utara+RT+03+RW+03+No.+23+Desa+Kemiri+Barat+Kecamatan+Subah+Kabupaten+Batang+Jawa+Tengah+51262" target="_blank" rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                        <span data-i18n="Buka di Google Maps">Buka di Google Maps</span>
+                    </a>
                 </div>
 
                 <div class="footer-col">
@@ -405,7 +418,7 @@
             <div class="footer-bottom">
                 <p data-i18n="© 2026 BJO Furface. Hak Cipta Dilindungi.">&copy; 2026 BJO Furface. Hak Cipta Dilindungi.</p>
                 <!-- ISI DARI ADMIN: lengkapi nama anggota kelompok UAS Web Programming jika diperlukan -->
-                <p data-i18n="Katalog Resmi &amp; Cerita Brand — Proyek UAS Web Programming">Katalog Resmi &amp; Cerita Brand &mdash; Proyek UAS Web Programming</p>
+                <p data-i18n="Katalog Resmi &amp; Cerita Brand">Katalog Resmi &amp; Cerita Brand</p>
             </div>
         </div>
     </footer>
@@ -417,6 +430,29 @@
         Chat WhatsApp
     </a>
     <button type="button" class="back-to-top" id="back-to-top" aria-label="Kembali ke atas halaman"></button>
+
+    <dialog class="featured-piece-dialog" id="featured-piece-dialog" role="dialog" aria-modal="true"
+        aria-labelledby="featured-piece-title" aria-label="Karya pilihan unggulan BJO Furface"
+        data-i18n-aria-label="Karya pilihan unggulan BJO Furface">
+        <div class="featured-piece-card">
+            <button type="button" class="featured-piece-close" data-featured-dialog-close
+                aria-label="Tutup popup karya pilihan" data-i18n-aria-label="Tutup popup karya pilihan">
+                <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false">
+                    <path d="M3 3l10 10M13 3L3 13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                </svg>
+            </button>
+            <p class="featured-piece-eyebrow" data-i18n="KARYA PILIHAN">KARYA PILIHAN</p>
+            <h2 id="featured-piece-title" data-i18n="Satu motif, satu pemilik.">Satu motif, satu pemilik.</h2>
+            <div class="featured-piece-products" data-featured-popup-products></div>
+            <a class="featured-piece-rating" href="https://shopee.co.id/bjofurface" target="_blank"
+                rel="noopener noreferrer" data-i18n="★ 4.8 di Shopee">★ 4.8 di Shopee</a>
+            <div class="featured-piece-actions">
+                <a class="btn featured-piece-primary" data-featured-whatsapp href="https://wa.me/6287739113037"
+                    target="_blank" rel="noopener noreferrer" data-i18n="Pesan via WhatsApp">Pesan via WhatsApp</a>
+                <a class="btn featured-piece-secondary" href="produk.html" data-i18n="Lihat Katalog">Lihat Katalog</a>
+            </div>
+        </div>
+    </dialog>
 </body>
 
 </html>
