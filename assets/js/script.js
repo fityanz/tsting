@@ -14,6 +14,9 @@
       "Sejak 2018, Kemiri Barat, Batang": "Since 2018 · Kemiri Barat, Batang", "Beranda": "Home", "Tentang": "About",
       "Tentang Kami": "About Us", "Produk": "Products", "Keunggulan": "Why BJO", "Galeri": "Gallery", "Kontak": "Contact",
       "Chat WhatsApp": "Chat on WhatsApp", "Tutup menu navigasi": "Close navigation menu", "Buka menu navigasi": "Open navigation menu",
+      "KARYA PILIHAN": "FEATURED PIECES", "Satu motif, satu pemilik.": "One pattern, one owner.",
+      "Lihat Katalog": "View Catalog", "Karya pilihan unggulan BJO Furface": "Featured pieces from BJO Furface",
+      "Tutup popup karya pilihan": "Close featured pieces dialog",
       "Menu seluler": "Mobile menu", "Navigasi utama": "Main navigation", "Navigasi seluler": "Mobile navigation",
       "Kembali ke atas halaman": "Back to top", "Informasi singkat brand": "Brand highlights", "Beranda BJO Furface": "BJO Furface home",
       "Sorotan koleksi utama BJO Furface": "BJO Furface collection highlights", "Kontrol slide hero": "Hero slide controls", "Pilih slide": "Choose a slide",
@@ -83,6 +86,7 @@
       "Filter berdasarkan kategori": "Filter by category", "Daftar dan filter produk": "Browse and filter products", "Urutkan:": "Sort by:", "Urutan Kurasi": "Curated order", "Harga: Terendah ke Tertinggi": "Price: Low to High", "Harga: Tertinggi ke Terendah": "Price: High to Low", "Nama: A – Z": "Name: A–Z",
       "Menampilkan 7 produk": "Showing 7 products", "Harga dan ketersediaan dapat berubah. Silakan konfirmasi melalui WhatsApp.": "Prices and availability may change. Please confirm via WhatsApp.", "Filter dan pengurutan memerlukan JavaScript. Semua produk tetap tercantum di atas.": "Filtering and sorting require JavaScript. All products are listed above.",
       "Bahan": "Materials", "Ukuran": "Dimensions", "Setiap karya memiliki alur serat dan komposisi resin yang khas. Konfirmasi harga dan ketersediaan melalui WhatsApp.": "Every piece has its own grain and resin composition. Please confirm price and availability via WhatsApp.", "Pesan via WhatsApp": "Order on WhatsApp", "Lihat di Shopee": "Shop on Shopee", "Tampilkan foto": "Show photo", "dari": "of",
+      "Halo BJO Furface, saya ingin menanyakan karya pilihan.": "Hello BJO Furface, I’d like to ask about your featured pieces.",
       "Lihat eksplorasi di galeri": "Explore the gallery", "Mohon isi nama dan pesan Anda terlebih dahulu sebelum mengirim ke WhatsApp.": "Please enter your name and message before continuing to WhatsApp.",
       "Halo BJO Furface, saya ingin bertanya mengenai produk": "Hello BJO Furface, I’d like to ask about", "Halo BJO Furface, perkenalkan saya": "Hello BJO Furface, my name is",
       "Halo BJO Furface, saya ingin bertanya mengenai brand BJO Furface.": "Hello BJO Furface, I’d like to ask about the brand.", "Halo BJO Furface, saya ingin bertanya mengenai produk.": "Hello BJO Furface, I’d like to ask about your products.",
@@ -1190,6 +1194,96 @@
     });
   }
 
+  /* 7. Session-only featured pieces popup for the homepage. */
+  function initFeaturedPiecesPopup() {
+    const dialog = document.getElementById("featured-piece-dialog");
+    if (!dialog) return;
+
+    const storageKey = "bjo-featured-pieces-shown";
+    try {
+      if (sessionStorage.getItem(storageKey) === "true") return;
+    } catch (_error) {
+      // Keep the popup usable when browser storage is unavailable.
+    }
+
+    const productList = dialog.querySelector("[data-featured-popup-products]");
+    const closeButton = dialog.querySelector("[data-featured-dialog-close]");
+    const whatsappLink = dialog.querySelector("[data-featured-whatsapp]");
+    if (!productList || !closeButton || !whatsappLink) return;
+
+    PRODUCTS.filter((product) => product.badge === "UNGGULAN").forEach((product) => {
+      const item = document.createElement("article");
+      item.className = "featured-piece-item";
+
+      const image = document.createElement("img");
+      image.src = product.image;
+      image.alt = product.name;
+      image.loading = "lazy";
+      item.appendChild(image);
+
+      const details = document.createElement("div");
+      details.className = "featured-piece-item__details";
+
+      const name = document.createElement("h3");
+      name.textContent = product.name;
+      details.appendChild(name);
+
+      const price = document.createElement("p");
+      price.className = "featured-piece-item__price";
+      price.textContent = product.priceFormatted;
+      details.appendChild(price);
+
+      const note = document.createElement("p");
+      note.className = "featured-piece-item__note";
+      note.dataset.i18n = "Motif hanya satu, tidak akan sama lagi.";
+      note.textContent = translation(note.dataset.i18n);
+      details.appendChild(note);
+
+      item.appendChild(details);
+      productList.appendChild(item);
+    });
+
+    function updateWhatsAppLink() {
+      const message = translation("Halo BJO Furface, saya ingin menanyakan karya pilihan.");
+      whatsappLink.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+    }
+    updateWhatsAppLink();
+    window.addEventListener("bjo:languagechange", updateWhatsAppLink);
+
+    function hasBlockingOverlay() {
+      const productDialog = document.getElementById("product-detail-dialog");
+      const drawer = document.getElementById("mobile-drawer");
+      return Boolean(productDialog?.open || drawer?.classList.contains("is-open"));
+    }
+
+    let previousFocus = null;
+    function openWhenAvailable() {
+      if (hasBlockingOverlay()) {
+        window.setTimeout(openWhenAvailable, 350);
+        return;
+      }
+
+      previousFocus = document.activeElement;
+      try {
+        sessionStorage.setItem(storageKey, "true");
+      } catch (_error) {
+        // The popup still stays single-use for this page lifetime.
+      }
+      dialog.showModal();
+      closeButton.focus();
+    }
+
+    closeButton.addEventListener("click", () => dialog.close());
+    dialog.addEventListener("click", (event) => {
+      if (event.target === dialog) dialog.close();
+    });
+    dialog.addEventListener("close", () => {
+      if (previousFocus?.isConnected) previousFocus.focus({ preventScroll: true });
+    });
+
+    window.setTimeout(openWhenAvailable, 700);
+  }
+
   /* 7. Galeri Filter & Keyboard-Accessible Lightbox */
   function initGalleryAndLightbox() {
     const galleryGrid = document.getElementById("gallery-grid");
@@ -1401,6 +1495,7 @@
     initFeaturedSection();
     initProductCatalogPage();
     initProductDetails();
+    initFeaturedPiecesPopup();
     initGalleryAndLightbox();
     initContactForm();
     initScrollReveal();
