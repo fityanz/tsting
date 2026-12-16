@@ -253,7 +253,11 @@
       button.type = "button";
       button.className = "language-switch" + (container === headerActions ? " language-switch-header" : " language-switch-drawer");
       button.addEventListener("click", () => setLanguage(currentLanguage === "id" ? "en" : "id"));
-      container.appendChild(button);
+      if (container === headerActions) {
+        container.insertBefore(button, container.querySelector(".nav-toggle"));
+      } else {
+        container.appendChild(button);
+      }
     });
     setLanguage(localStorage.getItem("bjo-language") || "id");
   }
