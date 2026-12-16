@@ -57,7 +57,7 @@
       "Karakter Kriya": "The Character of Craft", "Keunggulan Karya": "What Sets Our Craft Apart", "Pilar Produksi": "Our Craft Principles", "Empat Pilar BJO Furface": "Four Principles of BJO Furface",
       "Nilai mendasar yang dijaga pada setiap tahapan pembuatan produk di workshop BJO Furface, Desa Kemiri Barat, Subah, Kabupaten Batang.": "The principles that guide every stage of making at the BJO Furface workshop in Kemiri Barat, Subah, Batang.",
       "Mengolah kembali potongan limbah kayu jati dari kawasan Alas Roban menjadi produk pakai dan dekoratif yang bernilai guna dalam jangka panjang.": "Reclaimed teak from the Alas Roban area is transformed into useful, decorative pieces made to be valued for years.",
-      "Motif Tiap Produk Unik": "A Pattern All Its Own", "Arah serat alami kayu jati dan alur resin membentuk tampilan berbeda pada tiap unit, sejalan dengan prinsip One Product For One Person .": "The natural teak grain and resin flow make every piece distinct, true to our principle: One Product For One Person.",
+      "Motif Tiap Produk Unik": "A Pattern All Its Own", "Arah serat alami kayu jati dan alur resin membentuk tampilan berbeda pada tiap unit, sejalan dengan prinsip One Product For One Person.": "The natural teak grain and resin flow make every piece distinct, true to our principle: One Product For One Person.",
       "Dibuat Manual oleh Pengrajin Lokal": "Made by Local Artisans", "Seluruh proses pemotongan, perakitan, pengamplasan, hingga finishing dikerjakan secara teliti di workshop Desa Kemiri Barat sejak 2018.": "Since 2018, every step—from cutting and assembly to sanding and finishing—has been carried out with care in our Kemiri Barat workshop.",
       "Layanan Custom Fleksibel": "Flexible Custom Orders", "Pemesanan custom ditangani langsung oleh pemilik. Warna tas dapat dipesan satuan tanpa minimal order, sedangkan bentuk atau model khusus mengikuti kuantitas tertentu.": "Custom orders are handled directly by the owner. Bag colors can be ordered one at a time with no minimum; custom shapes and styles require a minimum quantity.",
       "Perpaduan Serat Kayu & Resin": "Where Teak Grain Meets Resin", "Penggabungan material limbah kayu jati dengan elemen resin memungkinkan terciptanya kontras tekstur antara kehangatan serat kayu alami dan kejernihan lapisan resin pada peralatan saji, jam dinding, maupun jam tangan.": "Pairing reclaimed teak with resin brings together the warmth of natural wood grain and the clarity of resin across serving pieces, wall clocks, and watches.",
@@ -1106,6 +1106,7 @@
     let activeProduct = null;
     let activePhotoIndex = 0;
     let lastTrigger = null;
+    let pageScrollY = 0;
 
     function showPhoto(index) {
       if (!activeProduct || !activeProduct.gallery?.length) return;
@@ -1126,6 +1127,7 @@
       activeProduct = product;
       activePhotoIndex = 0;
       lastTrigger = trigger;
+      pageScrollY = window.scrollY;
       dialog.dataset.productId = product.id;
       dialog.querySelector("#product-detail-category").textContent = translation(`category:${product.category}`);
       dialog.querySelector("#product-detail-title").textContent = product.name;
@@ -1153,6 +1155,7 @@
       });
 
       showPhoto(0);
+      document.documentElement.classList.add("product-detail-open");
       dialog.showModal();
     }
 
@@ -1160,7 +1163,12 @@
       const trigger = event.target.closest("[data-product-detail]");
       if (!trigger) return;
       const product = PRODUCTS.find((item) => item.id === trigger.dataset.productDetail);
-      if (product) openProduct(product, trigger);
+      if (product) {
+        const returnTrigger = trigger.closest(".featured-piece-item")
+          ? Array.from(document.querySelectorAll(".product-card-trigger")).find((card) => card.dataset.productDetail === product.id) || trigger
+          : trigger;
+        openProduct(product, returnTrigger);
+      }
     });
 
     dialog.querySelector("[data-detail-close]").addEventListener("click", () => dialog.close());
@@ -1189,7 +1197,9 @@
       if (event.target === dialog) dialog.close();
     });
     dialog.addEventListener("close", () => {
-      if (lastTrigger?.isConnected) lastTrigger.focus();
+      document.documentElement.classList.remove("product-detail-open");
+      if (lastTrigger?.isConnected) lastTrigger.focus({ preventScroll: true });
+      document.documentElement.scrollTop = pageScrollY;
       activeProduct = null;
     });
   }
@@ -1214,6 +1224,15 @@
     PRODUCTS.filter((product) => product.badge === "UNGGULAN").forEach((product) => {
       const item = document.createElement("article");
       item.className = "featured-piece-item";
+      item.dataset.productDetail = product.id;
+      item.tabIndex = 0;
+      item.setAttribute("role", "button");
+      item.addEventListener("click", () => dialog.close());
+      item.addEventListener("keydown", (event) => {
+        if (event.key !== "Enter" && event.key !== " ") return;
+        event.preventDefault();
+        item.click();
+      });
 
       const image = document.createElement("img");
       image.src = product.image;
@@ -1278,7 +1297,9 @@
       if (event.target === dialog) dialog.close();
     });
     dialog.addEventListener("close", () => {
-      if (previousFocus?.isConnected) previousFocus.focus({ preventScroll: true });
+      if (!document.getElementById("product-detail-dialog")?.open && previousFocus?.isConnected) {
+        previousFocus.focus({ preventScroll: true });
+      }
     });
 
     window.setTimeout(openWhenAvailable, 700);
