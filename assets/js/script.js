@@ -1,5 +1,5 @@
 /* ==========================================================================
-   BJO FURFACE — Vanilla JavaScript (Single Source of Truth & Interactions)
+   BJO FURFACE: Vanilla JavaScript (Single Source of Truth & Interactions)
    ========================================================================== */
 
 (function () {
@@ -46,7 +46,7 @@
       "Komunitas": "Connect with Us", "Instagram @bjofurface": "Instagram @bjofurface", "Instagram @bjofurface_fashion (Fashion)": "Instagram @bjofurface_fashion (Fashion)",
       "Potongan limbah kayu jati dari kawasan Alas Roban menyimpan guratan serat, mata kayu, dan kontur alami yang tidak dapat direplikasi oleh mesin massal. Di workshop BJO Furface yang berlokasi di Desa Kemiri Barat, Subah, material tersebut dipilih dan diolah kembali menjadi ragam produk kriya seperti tas kayu, jam tangan, jam dinding, hingga peralatan saji dapur.": "Reclaimed teak from the Alas Roban area carries distinctive grain, knots, and natural contours that mass production cannot replicate. At the BJO Furface workshop in Kemiri Barat, Subah, these pieces are selected and shaped into wooden bags, watches, wall clocks, and serving pieces.",
       "Setiap perpaduan kayu jati dan resin menghasilkan pola visual yang berdiri sendiri untuk masing-masing unit yang selesai diproduksi.": "Each pairing of teak and resin creates a singular pattern for every finished piece.",
-      "BJO Furface berawal dari limbah kayu jati di sekitar Alas Roban yang selama ini hanya dipakai sebagai kayu bakar. Limbah itu, terutama limbah akar, diolah kembali menjadi produk bernilai: karena setiap potongan kayu membawa guratan dan lekuk alami yang berbeda, tidak ada dua produk yang sama persis, sesuai dengan tagline BJO Furface, One Product For One Person.": "BJO Furface began with teak waste from around Alas Roban, material that had often been used only as firewood. The waste, especially root wood, is transformed into valued pieces. Every cut has its own natural grain and contours, so no two products are exactly alike—true to the BJO Furface tagline, One Product For One Person.",
+      "BJO Furface berawal dari limbah kayu jati di sekitar Alas Roban yang selama ini hanya dipakai sebagai kayu bakar. Limbah itu, terutama limbah akar, diolah kembali menjadi produk bernilai: karena setiap potongan kayu membawa guratan dan lekuk alami yang berbeda, tidak ada dua produk yang sama persis, sesuai dengan tagline BJO Furface, One Product For One Person.": "BJO Furface began with teak waste from around Alas Roban, material that had often been used only as firewood. The waste, especially root wood, is transformed into valued pieces. Every cut has its own natural grain and contours, so no two products are exactly alike, true to the BJO Furface tagline, One Product For One Person.",
       "Limbah kayu jati Alas Roban & resin": "Reclaimed Alas Roban teak and resin", "Alur Pengerjaan": "How It’s Made", "Garis Besar Proses Produksi": "Our Making Process",
       "Seleksi Bahan Baku": "Selecting the Wood", "Potong & Bentuk Pola": "Cutting and Shaping", "Rakit & Padu Resin": "Assembly and Resin Work", "Amplas & Finishing": "Sanding and Finishing",
       "Memilih potongan limbah kayu jati dengan karakter serat dan kepadatan yang sesuai untuk konstruksi produk.": "We select reclaimed teak pieces with the right grain and density for each design.",
@@ -57,18 +57,18 @@
       "Karakter Kriya": "The Character of Craft", "Keunggulan Karya": "What Sets Our Craft Apart", "Pilar Produksi": "Our Craft Principles", "Empat Pilar BJO Furface": "Four Principles of BJO Furface",
       "Nilai mendasar yang dijaga pada setiap tahapan pembuatan produk di workshop BJO Furface, Desa Kemiri Barat, Subah, Kabupaten Batang.": "The principles that guide every stage of making at the BJO Furface workshop in Kemiri Barat, Subah, Batang.",
       "Mengolah kembali potongan limbah kayu jati dari kawasan Alas Roban menjadi produk pakai dan dekoratif yang bernilai guna dalam jangka panjang.": "Reclaimed teak from the Alas Roban area is transformed into useful, decorative pieces made to be valued for years.",
-      "Motif Tiap Produk Unik": "A Pattern All Its Own", "Arah serat alami kayu jati dan alur resin membentuk tampilan berbeda pada tiap unit, sejalan dengan prinsip One Product For One Person .": "The natural teak grain and resin flow make every piece distinct, true to our principle: One Product For One Person.",
-      "Dibuat Manual oleh Pengrajin Lokal": "Made by Local Artisans", "Seluruh proses pemotongan, perakitan, pengamplasan, hingga finishing dikerjakan secara teliti di workshop Desa Kemiri Barat sejak 2018.": "Since 2018, every step—from cutting and assembly to sanding and finishing—has been carried out with care in our Kemiri Barat workshop.",
+      "Motif Tiap Produk Unik": "A Pattern All Its Own", "Arah serat alami kayu jati dan alur resin membentuk tampilan berbeda pada tiap unit, sejalan dengan prinsip One Product For One Person.": "The natural teak grain and resin flow make every piece distinct, true to our principle: One Product For One Person.",
+      "Dibuat Manual oleh Pengrajin Lokal": "Made by Local Artisans", "Seluruh proses pemotongan, perakitan, pengamplasan, hingga finishing dikerjakan secara teliti di workshop Desa Kemiri Barat sejak 2018.": "Since 2018, every step, from cutting and assembly to sanding and finishing, has been carried out with care in our Kemiri Barat workshop.",
       "Layanan Custom Fleksibel": "Flexible Custom Orders", "Pemesanan custom ditangani langsung oleh pemilik. Warna tas dapat dipesan satuan tanpa minimal order, sedangkan bentuk atau model khusus mengikuti kuantitas tertentu.": "Custom orders are handled directly by the owner. Bag colors can be ordered one at a time with no minimum; custom shapes and styles require a minimum quantity.",
       "Perpaduan Serat Kayu & Resin": "Where Teak Grain Meets Resin", "Penggabungan material limbah kayu jati dengan elemen resin memungkinkan terciptanya kontras tekstur antara kehangatan serat kayu alami dan kejernihan lapisan resin pada peralatan saji, jam dinding, maupun jam tangan.": "Pairing reclaimed teak with resin brings together the warmth of natural wood grain and the clarity of resin across serving pieces, wall clocks, and watches.",
       "Lihat seluruh produk di katalog →": "View the full collection →", "Arsip Visual": "Visual Journal", "Galeri Karya & Workshop": "Pieces & Workshop",
       "Dokumentasi eksplorasi kayu jati dan resin, detail sudut produk, hingga suasana pengerjaan dan ruang pamer BJO Furface di Kemiri Barat. Klik foto mana saja untuk memperbesar.": "A closer look at teak and resin, product details, and daily life in the BJO Furface workshop and showroom in Kemiri Barat. Select any photo to enlarge it.",
       "Karya & Detail": "Pieces & Details", "Workshop & Showroom": "Workshop & Showroom", "Proses Produksi": "Making Process", "Filter kategori galeri": "Filter gallery by category",
-      "Karya Peta Kepulauan Indonesia — Kayu Jati & Resin": "Indonesian Archipelago — Teak and Resin", "Lukisan Resin Ombak — Eksplorasi Kayu & Resin": "Resin Wave Art — Wood and Resin Study", "Close-up Tekstur Resin & Serat Jati": "Resin Texture and Teak Grain — Close-up",
-      "Interior Workshop BJO Furface — Kemiri Barat": "Inside the BJO Furface Workshop — Kemiri Barat", "Display Showroom BJO Furface (1)": "BJO Furface Showroom Display (1)", "Display Showroom BJO Furface (2)": "BJO Furface Showroom Display (2)",
-      "Penampan Island — Detail Sudut 2": "Penampan Island — Detail, Angle 2", "Penampan Island — Detail Sudut 3": "Penampan Island — Detail, Angle 3", "Penampan Island — Detail Sudut 4": "Penampan Island — Detail, Angle 4", "Penampan Island — Detail Sudut 5": "Penampan Island — Detail, Angle 5",
-      "Wooden Watch (Silver) — Detail Dial": "Wooden Watch (Silver) — Dial Detail", "Wooden Watch (Silver) — Detail Strap": "Wooden Watch (Silver) — Strap Detail", "Wooden Watch (Silver) — Detail Sudut 5": "Wooden Watch (Silver) — Detail, Angle 5",
-      "Proses Produksi — Bahan Baku Limbah Jati": "Making Process — Reclaimed Teak", "Proses Produksi — Pemotongan Kayu": "Making Process — Cutting the Wood", "Proses Produksi — Perakitan Komponen": "Making Process — Assembling the Components", "Proses Produksi — Poles & Finishing": "Making Process — Polishing and Finishing",
+      "Karya Peta Kepulauan Indonesia, Kayu Jati & Resin": "Indonesian Archipelago, Teak and Resin", "Lukisan Resin Ombak, Eksplorasi Kayu & Resin": "Resin Wave Art, Wood and Resin Study", "Close-up Tekstur Resin & Serat Jati": "Resin Texture and Teak Grain, Close-up",
+      "Interior Workshop BJO Furface, Kemiri Barat": "Inside the BJO Furface Workshop, Kemiri Barat", "Display Showroom BJO Furface (1)": "BJO Furface Showroom Display (1)", "Display Showroom BJO Furface (2)": "BJO Furface Showroom Display (2)",
+      "Penampan Island, Detail Sudut 2": "Penampan Island, Detail, Angle 2", "Penampan Island, Detail Sudut 3": "Penampan Island, Detail, Angle 3", "Penampan Island, Detail Sudut 4": "Penampan Island, Detail, Angle 4", "Penampan Island, Detail Sudut 5": "Penampan Island, Detail, Angle 5",
+      "Wooden Watch (Silver), Detail Dial": "Wooden Watch (Silver), Dial Detail", "Wooden Watch (Silver), Detail Strap": "Wooden Watch (Silver), Strap Detail", "Wooden Watch (Silver), Detail Sudut 5": "Wooden Watch (Silver), Detail, Angle 5",
+      "Proses Produksi, Bahan Baku Limbah Jati": "Making Process, Reclaimed Teak", "Proses Produksi, Pemotongan Kayu": "Making Process, Cutting the Wood", "Proses Produksi, Perakitan Komponen": "Making Process, Assembling the Components", "Proses Produksi, Poles & Finishing": "Making Process, Polishing and Finishing",
       "Perbesar foto Karya Peta Kepulauan Indonesia dari Kayu Jati dan Resin": "Enlarge photo of the teak and resin Indonesian Archipelago piece", "Perbesar foto Lukisan Resin Ombak pada Kayu Jati": "Enlarge photo of resin wave art on teak", "Perbesar foto Close-up Tekstur Resin dan Kayu Jati": "Enlarge close-up of resin texture and teak grain", "Perbesar foto Interior Workshop BJO Furface": "Enlarge photo of the BJO Furface workshop interior", "Perbesar foto Display Showroom BJO Furface": "Enlarge photo of the BJO Furface showroom", "Perbesar foto Sudut Display Showroom BJO Furface": "Enlarge photo of another BJO Furface showroom angle", "Perbesar foto Detail Penampan Island Tampak Samping": "Enlarge side detail of Penampan Island", "Perbesar foto Detail Penampan Island Tampak Atas": "Enlarge top detail of Penampan Island", "Perbesar foto Detail Pegangan dan Tepian Penampan Island": "Enlarge handle and edge detail of Penampan Island", "Perbesar foto Detail Finishing Penampan Island": "Enlarge Penampan Island finishing detail", "Perbesar foto Detail Dial Wooden Watch Silver": "Enlarge Wooden Watch Silver dial detail", "Perbesar foto Detail Strap Kayu Wooden Watch Silver": "Enlarge Wooden Watch Silver wooden strap detail", "Perbesar foto Tampilan Keseluruhan Wooden Watch Silver": "Enlarge full view of Wooden Watch Silver", "Perbesar foto Bahan Baku Limbah Kayu Jati": "Enlarge photo of reclaimed teak", "Perbesar foto Pemotongan Bahan Kayu Jati": "Enlarge photo of teak being cut", "Perbesar foto Perakitan Komponen Kerajinan": "Enlarge photo of craft components being assembled", "Perbesar foto Proses Poles Akhir Produk": "Enlarge photo of the final polishing process",
       "Tutup tampilan foto": "Close photo viewer", "Foto sebelumnya": "Previous photo", "Foto berikutnya": "Next photo", "Hubungi Kami": "Get in Touch", "Kontak & Workshop": "Contact & Workshop", "Informasi Resmi": "Contact Information", "Alamat Workshop": "Workshop Address", "Jam Operasional": "Opening Hours", "Kanal Resmi & Marketplace": "Official Channels & Marketplace", "Instagram Utama: @bjofurface": "Main Instagram: @bjofurface", "Instagram Fashion: @bjofurface_fashion": "Fashion Instagram: @bjofurface_fashion", "Chat Langsung via WhatsApp": "Chat with us on WhatsApp",
       "Senin–Sabtu: 08.00–16.00": "Monday–Saturday: 8:00 am–4:00 pm", "Minggu: Libur": "Sunday: Closed",
@@ -103,12 +103,12 @@
       "Wooden Watch (Gold).description": "A wooden watch that brings natural grain to an everyday accessory. Gold-tone accents complement the teak and resin. Made with reclaimed teak from the Alas Roban area, especially root wood, paired with resin; each piece has its own natural grain and contours, so no two are exactly alike.",
       "Wooden Watch (Silver).description": "A wooden watch with resin and silver-tone accents. Natural materials and metal components come together in a functional accessory with a distinctive character. Made with reclaimed teak from the Alas Roban area, especially root wood, paired with resin; each piece has its own natural grain and contours, so no two are exactly alike.",
       "material:all": "Reclaimed Alas Roban teak and resin", "category:Tas Kayu": "Wooden Bags", "category:Peralatan Dapur": "Kitchenware", "category:Jam Dinding": "Wall Clock", "category:Jam Tangan": "Wristwatch",
-      "BJO Furface — One Product For One Person | Kerajinan Limbah Kayu Jati": "BJO Furface — One Product For One Person | Reclaimed Teak Craft",
-      "Tentang Kami — BJO Furface | Kriya Limbah Kayu Jati Batang": "About — BJO Furface | Reclaimed Teak Craft from Batang",
-      "Katalog Produk — BJO Furface | Tas Kayu, Jam & Peralatan Dapur": "Products — BJO Furface | Wooden Bags, Watches & Kitchenware",
-      "Keunggulan — BJO Furface | Kriya Limbah Kayu Jati": "Our Craft — BJO Furface | Reclaimed Teak",
-      "Galeri — BJO Furface | Dokumentasi Karya, Workshop & Showroom": "Gallery — BJO Furface | Pieces, Workshop & Showroom",
-      "Kontak & Lokasi — BJO Furface | Kemiri Barat, Subah, Batang": "Contact & Location — BJO Furface | Kemiri Barat, Subah, Batang",
+      "BJO Furface: One Product For One Person | Kerajinan Limbah Kayu Jati": "BJO Furface: One Product For One Person | Reclaimed Teak Craft",
+      "Tentang Kami | BJO Furface | Kriya Limbah Kayu Jati Batang": "About | BJO Furface | Reclaimed Teak Craft from Batang",
+      "Katalog Produk | BJO Furface | Tas Kayu, Jam & Peralatan Dapur": "Products | BJO Furface | Wooden Bags, Watches & Kitchenware",
+      "Keunggulan | BJO Furface | Kriya Limbah Kayu Jati": "Our Craft | BJO Furface | Reclaimed Teak",
+      "Galeri | BJO Furface | Dokumentasi Karya, Workshop & Showroom": "Gallery | BJO Furface | Pieces, Workshop & Showroom",
+      "Kontak & Lokasi | BJO Furface | Kemiri Barat, Subah, Batang": "Contact & Location | BJO Furface | Kemiri Barat, Subah, Batang",
       "Kisah BJO Furface sejak 2018 di Desa Kemiri Barat, Subah, Kabupaten Batang. Mengolah limbah kayu jati Alas Roban menjadi karya unik dengan prinsip One Product For One Person.": "Discover BJO Furface, founded in 2018 in Kemiri Barat, Batang. Reclaimed Alas Roban teak is shaped into one-of-a-kind pieces inspired by One Product For One Person.",
       "Katalog produk kriya limbah kayu jati dan resin BJO Furface. Tas kayu, jam tangan, jam dinding, dan peralatan dapur handmade dari Batang.": "Explore BJO Furface’s reclaimed teak and resin collection: handcrafted wooden bags, watches, wall clocks, and kitchenware from Batang.",
       "Galeri dokumentasi karya, workshop, dan showroom BJO Furface di Kemiri Barat, Batang.": "A visual journal of BJO Furface pieces, workshop, and showroom in Kemiri Barat, Batang.",
@@ -1106,6 +1106,7 @@
     let activeProduct = null;
     let activePhotoIndex = 0;
     let lastTrigger = null;
+    let pageScrollY = 0;
 
     function showPhoto(index) {
       if (!activeProduct || !activeProduct.gallery?.length) return;
@@ -1126,6 +1127,7 @@
       activeProduct = product;
       activePhotoIndex = 0;
       lastTrigger = trigger;
+      pageScrollY = window.scrollY;
       dialog.dataset.productId = product.id;
       dialog.querySelector("#product-detail-category").textContent = translation(`category:${product.category}`);
       dialog.querySelector("#product-detail-title").textContent = product.name;
@@ -1153,6 +1155,7 @@
       });
 
       showPhoto(0);
+      document.documentElement.classList.add("product-detail-open");
       dialog.showModal();
     }
 
@@ -1160,7 +1163,12 @@
       const trigger = event.target.closest("[data-product-detail]");
       if (!trigger) return;
       const product = PRODUCTS.find((item) => item.id === trigger.dataset.productDetail);
-      if (product) openProduct(product, trigger);
+      if (product) {
+        const returnTrigger = trigger.closest(".featured-piece-item")
+          ? Array.from(document.querySelectorAll(".product-card-trigger")).find((card) => card.dataset.productDetail === product.id) || trigger
+          : trigger;
+        openProduct(product, returnTrigger);
+      }
     });
 
     dialog.querySelector("[data-detail-close]").addEventListener("click", () => dialog.close());
@@ -1189,7 +1197,9 @@
       if (event.target === dialog) dialog.close();
     });
     dialog.addEventListener("close", () => {
-      if (lastTrigger?.isConnected) lastTrigger.focus();
+      document.documentElement.classList.remove("product-detail-open");
+      if (lastTrigger?.isConnected) lastTrigger.focus({ preventScroll: true });
+      document.documentElement.scrollTop = pageScrollY;
       activeProduct = null;
     });
   }
@@ -1214,6 +1224,15 @@
     PRODUCTS.filter((product) => product.badge === "UNGGULAN").forEach((product) => {
       const item = document.createElement("article");
       item.className = "featured-piece-item";
+      item.dataset.productDetail = product.id;
+      item.tabIndex = 0;
+      item.setAttribute("role", "button");
+      item.addEventListener("click", () => dialog.close());
+      item.addEventListener("keydown", (event) => {
+        if (event.key !== "Enter" && event.key !== " ") return;
+        event.preventDefault();
+        item.click();
+      });
 
       const image = document.createElement("img");
       image.src = product.image;
@@ -1278,7 +1297,9 @@
       if (event.target === dialog) dialog.close();
     });
     dialog.addEventListener("close", () => {
-      if (previousFocus?.isConnected) previousFocus.focus({ preventScroll: true });
+      if (!document.getElementById("product-detail-dialog")?.open && previousFocus?.isConnected) {
+        previousFocus.focus({ preventScroll: true });
+      }
     });
 
     window.setTimeout(openWhenAvailable, 700);
