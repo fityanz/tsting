@@ -1,8 +1,4 @@
-/* ==========================================================================
-   BJO FURFACE: Quiet Luxury Editorial Stylesheet
-   Palette: #FFFFFF, #F9F3EC, #26221C, #E5E5E5, #9A7B2D (sparingly), #241A12
-   Typography: Fraunces (Headings) & Inter (Body/UI)
-   ========================================================================== */
+/* BJO Furface styles */
 
 :root {
   --bg-primary: #FFFFFF;
@@ -620,7 +616,7 @@ select {
   color: var(--accent-brass);
 }
 
-/* 1. Hero Full Viewport Carousel */
+/* Hero */
 .hero-section {
   position: relative;
   height: calc(100vh - 36px);
@@ -767,7 +763,7 @@ select {
   margin-bottom: 48px;
 }
 
-/* Featured Products Carousel with Right Edge Peek */
+/* Featured Products */
 .featured-toolbar {
   display: flex;
   align-items: center;
@@ -908,7 +904,7 @@ select {
   margin-top: 2px;
 }
 
-/* Product Card (Portrait 2:3, 6px radius, Pill Badge, Hover Actions) */
+/* Product Cards */
 .product-card {
   display: flex;
   flex-direction: column;
@@ -1342,7 +1338,7 @@ select {
   margin: 0;
 }
 
-/* Catalog Page Filter & 4-Col Grid with Editorial Tile */
+/* Product Catalog */
 .filter-bar {
   display: flex;
   flex-wrap: wrap;
@@ -2063,7 +2059,7 @@ select {
   transition-duration: 100ms;
 }
 
-/* Shared scroll reveal animation. Gallery items override this locally. */
+/* Scroll Reveal */
 .reveal {
   opacity: 0;
   filter: blur(4px);
@@ -2178,7 +2174,7 @@ select {
   }
 }
 
-/* Editorial motion: slow the first look, then let each group arrive in turn. */
+/* Editorial Motion */
 .hero-slide.is-active .hero-img {
   animation: hero-image-settle 8s cubic-bezier(0.2, 0.65, 0.25, 1) both;
 }
@@ -2287,7 +2283,7 @@ select {
   }
 }
 
-/* Bjo Furface: material-led art direction */
+/* Material-led Art Direction */
 :root {
   --bg-primary: #F4F2ED;
   --bg-secondary: #E9E6DF;

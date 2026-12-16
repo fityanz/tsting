@@ -1,6 +1,4 @@
-/* ==========================================================================
-   BJO FURFACE: Vanilla JavaScript (Single Source of Truth & Interactions)
-   ========================================================================== */
+/* BJO Furface scripts */
 
 (function () {
   "use strict";
@@ -265,7 +263,7 @@
     setLanguage(localStorage.getItem("bjo-language") || "id");
   }
 
-  /* HARGA SEMENTARA DARI KKI, KONFIRMASI ADMIN */
+  /* Harga referensi KKI. */
   const PRODUCTS = [
     {
       id: "pemba-abstrack",
@@ -527,7 +525,7 @@
     return article;
   }
 
-  /* 1. Announcement Bar Rotation */
+  /* 1. Announcement Bar */
   function initAnnouncementBar() {
     const items = document.querySelectorAll("[data-announcement]");
     if (items.length <= 1 || prefersReducedMotion) return;
@@ -540,7 +538,7 @@
     }, 4000);
   }
 
-  /* 2. Header Scroll Behavior & Mobile Drawer */
+  /* 2. Header & Mobile Drawer */
   function initHeaderAndDrawer() {
     const header = document.getElementById("site-header");
     const backToTop = document.getElementById("back-to-top");
@@ -715,7 +713,7 @@
     });
   }
 
-  /* 3. Hero Carousel (Beranda) */
+  /* 3. Hero Carousel */
   function initHeroCarousel() {
     const slides = document.querySelectorAll("[data-hero-slide]");
     const dots = document.querySelectorAll("[data-hero-dot]");
@@ -788,7 +786,7 @@
     startAutoplay();
   }
 
-  /* 4. Beranda Featured Carousel + Tabs */
+  /* 4. Featured Carousel */
   function initFeaturedSection() {
     const track = document.getElementById("featured-track");
     if (!track) return;
@@ -949,7 +947,7 @@
     setActiveTabUI("unggulan");
   }
 
-  /* 5. Produk Page Filter, Sort & Editorial Map Tile */
+  /* 5. Product Catalog */
   function initProductCatalogPage() {
     const grid = document.getElementById("product-grid");
     if (!grid) return;
@@ -1068,7 +1066,7 @@
     renderCatalog();
   }
 
-  /* 6. Product detail dialog shared by home cards and the full catalog. */
+  /* 6. Product Details */
   function initProductDetails() {
     const dialog = document.createElement("dialog");
     dialog.className = "product-detail-dialog";
@@ -1211,7 +1209,7 @@
     });
   }
 
-  /* 7. Session-only featured pieces popup for the homepage. */
+  /* 7. Featured Pieces Popup */
   function initFeaturedPiecesPopup() {
     const dialog = document.getElementById("featured-piece-dialog");
     if (!dialog) return;
@@ -1312,7 +1310,7 @@
     window.setTimeout(openWhenAvailable, 700);
   }
 
-  /* 7. Galeri Filter & Keyboard-Accessible Lightbox */
+  /* 8. Gallery & Lightbox */
   function initGalleryAndLightbox() {
     const galleryGrid = document.getElementById("gallery-grid");
     const lightbox = document.getElementById("lightbox");
@@ -1445,7 +1443,7 @@
     });
   }
 
-  /* 7. Kontak Form -> Pre-filled WhatsApp */
+  /* 9. Contact Form */
   function initContactForm() {
     const form = document.getElementById("whatsapp-contact-form");
     if (!form) return;
@@ -1476,7 +1474,7 @@
     });
   }
 
-  /* 8. IntersectionObserver Scroll Reveal (Once, Subtle) */
+  /* 10. Scroll Reveal */
   function initScrollReveal() {
     const elements = document.querySelectorAll(".reveal");
     if (elements.length === 0) return;
