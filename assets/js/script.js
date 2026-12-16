@@ -252,7 +252,10 @@
       const button = document.createElement("button");
       button.type = "button";
       button.className = "language-switch" + (container === headerActions ? " language-switch-header" : " language-switch-drawer");
-      button.addEventListener("click", () => setLanguage(currentLanguage === "id" ? "en" : "id"));
+      button.addEventListener("click", () => {
+        setLanguage(currentLanguage === "id" ? "en" : "id");
+        button.blur();
+      });
       if (container === headerActions) {
         container.insertBefore(button, container.querySelector(".nav-toggle"));
       } else {
